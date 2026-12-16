@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Extremely Loud Music",
+      "type": "text",
+      "name": "",
+      "description": "Extremely Loud Music",
       "range": [
         1,
         1
       ],
       "_id": "CvmHGyBSHdFpWVmu",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.CvmHGyBSHdFpWVmu"
     },
     {
-      "text": "Biodiesel Conversion",
+      "type": "text",
+      "name": "",
+      "description": "Biodiesel Conversion",
       "range": [
         2,
         2
       ],
       "_id": "k0A7oWOA03EafuGo",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.k0A7oWOA03EafuGo"
     },
     {
-      "text": "Runs Silent",
+      "type": "text",
+      "name": "",
+      "description": "Runs Silent",
       "range": [
         3,
         3
       ],
       "_id": "CqCRBEFIeQr6Ks7d",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.CqCRBEFIeQr6Ks7d"
     },
     {
-      "text": "Religious Iconography",
+      "type": "text",
+      "name": "",
+      "description": "Religious Iconography",
       "range": [
         4,
         4
       ],
       "_id": "axZNwC60iXQHIGG4",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.axZNwC60iXQHIGG4"
     },
     {
-      "text": "Too Many Passengers",
+      "type": "text",
+      "name": "",
+      "description": "Too Many Passengers",
       "range": [
         5,
         5
       ],
       "_id": "YaDQlAxE8bWr7ygS",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.YaDQlAxE8bWr7ygS"
     },
     {
-      "text": "Polymorphic Coating",
+      "type": "text",
+      "name": "",
+      "description": "Polymorphic Coating",
       "range": [
         6,
         6
       ],
       "_id": "Rkua0P1dK0u9Sgiz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.Rkua0P1dK0u9Sgiz"
     },
     {
-      "text": "Overloaded With Cargo",
+      "type": "text",
+      "name": "",
+      "description": "Overloaded With Cargo",
       "range": [
         7,
         7
       ],
       "_id": "251491yWV2iMxPWn",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.251491yWV2iMxPWn"
     },
     {
-      "text": "Excessive Bumper Stickers",
+      "type": "text",
+      "name": "",
+      "description": "Excessive Bumper Stickers",
       "range": [
         8,
         8
       ],
       "_id": "qOWI2FhcQsXcApIP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.qOWI2FhcQsXcApIP"
     },
     {
-      "text": "Low Rider",
+      "type": "text",
+      "name": "",
+      "description": "Low Rider",
       "range": [
         9,
         9
       ],
       "_id": "JVz46mBnRUlxptBu",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!hDoOrQfebECLKDp0.JVz46mBnRUlxptBu"
     },
     {
-      "text": "Off Road Tires",
+      "type": "text",
+      "name": "",
+      "description": "Off Road Tires",
       "range": [
         10,
         10
       ],
       "_id": "FE2lJ4ATOuYtgRRU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

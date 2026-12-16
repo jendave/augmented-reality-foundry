@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Dogs",
+      "type": "text",
+      "name": "",
+      "description": "Dogs",
       "range": [
         1,
         2
       ],
       "_id": "PmvvBj2GXDmpYqOl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.PmvvBj2GXDmpYqOl"
     },
     {
-      "text": "Assassins",
+      "type": "text",
+      "name": "",
+      "description": "Assassins",
       "range": [
         3,
         4
       ],
       "_id": "YBXC61q11ym8q7Ut",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.YBXC61q11ym8q7Ut"
     },
     {
-      "text": "Dragons",
+      "type": "text",
+      "name": "",
+      "description": "Dragons",
       "range": [
         5,
         6
       ],
       "_id": "shqJs6iRw588B2MR",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.shqJs6iRw588B2MR"
     },
     {
-      "text": "Prophets",
+      "type": "text",
+      "name": "",
+      "description": "Prophets",
       "range": [
         7,
         8
       ],
       "_id": "3P1u94WULafVgejo",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.3P1u94WULafVgejo"
     },
     {
-      "text": "Machine",
+      "type": "text",
+      "name": "",
+      "description": "Machine",
       "range": [
         9,
         10
       ],
       "_id": "Ek5ZNkZGNw9sI6hZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.Ek5ZNkZGNw9sI6hZ"
     },
     {
-      "text": "Society",
+      "type": "text",
+      "name": "",
+      "description": "Society",
       "range": [
         11,
         12
       ],
       "_id": "6LynGRg95gRJTU58",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.6LynGRg95gRJTU58"
     },
     {
-      "text": "Freaks",
+      "type": "text",
+      "name": "",
+      "description": "Freaks",
       "range": [
         13,
         14
       ],
       "_id": "xM3rJfhUPsEeqhPr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.xM3rJfhUPsEeqhPr"
     },
     {
-      "text": "Girls",
+      "type": "text",
+      "name": "",
+      "description": "Girls",
       "range": [
         15,
         16
       ],
       "_id": "XvY8gyOEbahk9PcT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.XvY8gyOEbahk9PcT"
     },
     {
-      "text": "Militia",
+      "type": "text",
+      "name": "",
+      "description": "Militia",
       "range": [
         17,
         18
       ],
       "_id": "k5eeXvkRZjHJSt64",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.k5eeXvkRZjHJSt64"
     },
     {
-      "text": "Atrocity",
+      "type": "text",
+      "name": "",
+      "description": "Atrocity",
       "range": [
         19,
         20
       ],
       "_id": "j9GgJrrPS2i53M49",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.j9GgJrrPS2i53M49"
     },
     {
-      "text": "Impulse",
+      "type": "text",
+      "name": "",
+      "description": "Impulse",
       "range": [
         21,
         22
       ],
       "_id": "WAV4I808eLod98Ak",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.WAV4I808eLod98Ak"
     },
     {
-      "text": "Rippers",
+      "type": "text",
+      "name": "",
+      "description": "Rippers",
       "range": [
         23,
         24
       ],
       "_id": "kDFf3k4CWSPJODFH",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.kDFf3k4CWSPJODFH"
     },
     {
-      "text": "Savages",
+      "type": "text",
+      "name": "",
+      "description": "Savages",
       "range": [
         25,
         26
       ],
       "_id": "8AJdwIEnHLdmwfhH",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.8AJdwIEnHLdmwfhH"
     },
     {
-      "text": "Riot",
+      "type": "text",
+      "name": "",
+      "description": "Riot",
       "range": [
         27,
         28
       ],
       "_id": "5wuHRJYeq1YJs5Cq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.5wuHRJYeq1YJs5Cq"
     },
     {
-      "text": "Apocalypse",
+      "type": "text",
+      "name": "",
+      "description": "Apocalypse",
       "range": [
         29,
         30
       ],
       "_id": "T7Mnx2jBz5Tn3kV2",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.T7Mnx2jBz5Tn3kV2"
     },
     {
-      "text": "Storm",
+      "type": "text",
+      "name": "",
+      "description": "Storm",
       "range": [
         31,
         32
       ],
       "_id": "r3dcZVjUjzxqskcd",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.r3dcZVjUjzxqskcd"
     },
     {
-      "text": "Soldiers",
+      "type": "text",
+      "name": "",
+      "description": "Soldiers",
       "range": [
         33,
         34
       ],
       "_id": "F3ZRezPD5X2SsKKk",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.F3ZRezPD5X2SsKKk"
     },
     {
-      "text": "Cult",
+      "type": "text",
+      "name": "",
+      "description": "Cult",
       "range": [
         35,
         36
       ],
       "_id": "USvAhM2hU5i6qLFC",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.USvAhM2hU5i6qLFC"
     },
     {
-      "text": "Loas",
+      "type": "text",
+      "name": "",
+      "description": "Loas",
       "range": [
         37,
         38
       ],
       "_id": "SAXHhG1Ri5MUvDk9",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.SAXHhG1Ri5MUvDk9"
     },
     {
-      "text": "Kidz",
+      "type": "text",
+      "name": "",
+      "description": "Kidz",
       "range": [
         39,
         40
       ],
       "_id": "BG4Wl12sRHUiEZoc",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.BG4Wl12sRHUiEZoc"
     },
     {
-      "text": "Ghosts",
+      "type": "text",
+      "name": "",
+      "description": "Ghosts",
       "range": [
         41,
         42
       ],
       "_id": "tUOqtKi7cJuSgCiK",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.tUOqtKi7cJuSgCiK"
     },
     {
-      "text": "Church",
+      "type": "text",
+      "name": "",
+      "description": "Church",
       "range": [
         43,
         44
       ],
       "_id": "Xle6oQHA9NzFGOhP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.Xle6oQHA9NzFGOhP"
     },
     {
-      "text": "Technicals",
+      "type": "text",
+      "name": "",
+      "description": "Technicals",
       "range": [
         45,
         46
       ],
       "_id": "Bte0FM6gxTvmmlUj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.Bte0FM6gxTvmmlUj"
     },
     {
-      "text": "Clowns",
+      "type": "text",
+      "name": "",
+      "description": "Clowns",
       "range": [
         47,
         48
       ],
       "_id": "S7dY2hH3LsrzSjm3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.S7dY2hH3LsrzSjm3"
     },
     {
-      "text": "Fists",
+      "type": "text",
+      "name": "",
+      "description": "Fists",
       "range": [
         49,
         50
       ],
       "_id": "VUn885JkDY18HOZA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.VUn885JkDY18HOZA"
     },
     {
-      "text": "Sharks",
+      "type": "text",
+      "name": "",
+      "description": "Sharks",
       "range": [
         51,
         52
       ],
       "_id": "DUF3XmMDzcpk6Ok5",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.DUF3XmMDzcpk6Ok5"
     },
     {
-      "text": "Boys",
+      "type": "text",
+      "name": "",
+      "description": "Boys",
       "range": [
         53,
         54
       ],
       "_id": "zYZ0abpftwX45XSj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.zYZ0abpftwX45XSj"
     },
     {
-      "text": "Maniacs",
+      "type": "text",
+      "name": "",
+      "description": "Maniacs",
       "range": [
         55,
         56
       ],
       "_id": "JA4SmT10o6uowwkJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.JA4SmT10o6uowwkJ"
     },
     {
-      "text": "Ultimates",
+      "type": "text",
+      "name": "",
+      "description": "Ultimates",
       "range": [
         57,
         58
       ],
       "_id": "RoaoUVMdbpYmMpFx",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.RoaoUVMdbpYmMpFx"
     },
     {
-      "text": "Legends",
+      "type": "text",
+      "name": "",
+      "description": "Legends",
       "range": [
         59,
         60
       ],
       "_id": "8ILoeXy5u82j5b3V",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.8ILoeXy5u82j5b3V"
     },
     {
-      "text": "Killaz",
+      "type": "text",
+      "name": "",
+      "description": "Killaz",
       "range": [
         61,
         62
       ],
       "_id": "p7kAunBhjpFRljaj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.p7kAunBhjpFRljaj"
     },
     {
-      "text": "Bullets",
+      "type": "text",
+      "name": "",
+      "description": "Bullets",
       "range": [
         63,
         64
       ],
       "_id": "jp9i7QiM7soFApwa",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.jp9i7QiM7soFApwa"
     },
     {
-      "text": "Revolvers",
+      "type": "text",
+      "name": "",
+      "description": "Revolvers",
       "range": [
         65,
         66
       ],
       "_id": "qIA3byhdbB8njNKm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.qIA3byhdbB8njNKm"
     },
     {
-      "text": "Bosses",
+      "type": "text",
+      "name": "",
+      "description": "Bosses",
       "range": [
         67,
         68
       ],
       "_id": "tgot7pN18zZ0AxeE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.tgot7pN18zZ0AxeE"
     },
     {
-      "text": "Thugs",
+      "type": "text",
+      "name": "",
+      "description": "Thugs",
       "range": [
         69,
         70
       ],
       "_id": "uk9UKADHj38lFEeC",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.uk9UKADHj38lFEeC"
     },
     {
-      "text": "Babies",
+      "type": "text",
+      "name": "",
+      "description": "Babies",
       "range": [
         71,
         72
       ],
       "_id": "0GgWjHm85URJqlie",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.0GgWjHm85URJqlie"
     },
     {
-      "text": "Army",
+      "type": "text",
+      "name": "",
+      "description": "Army",
       "range": [
         73,
         74
       ],
       "_id": "MlvfA94oFdiqDOCl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.MlvfA94oFdiqDOCl"
     },
     {
-      "text": "Fanatics",
+      "type": "text",
+      "name": "",
+      "description": "Fanatics",
       "range": [
         75,
         76
       ],
       "_id": "Pb6SE7LsuTy1tbeT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.Pb6SE7LsuTy1tbeT"
     },
     {
-      "text": "Daddies",
+      "type": "text",
+      "name": "",
+      "description": "Daddies",
       "range": [
         77,
         78
       ],
       "_id": "EALIG2fuGB8MBxo1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.EALIG2fuGB8MBxo1"
     },
     {
-      "text": "Chaos",
+      "type": "text",
+      "name": "",
+      "description": "Chaos",
       "range": [
         79,
         80
       ],
       "_id": "sMIfGyiIF0CFgfXq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.sMIfGyiIF0CFgfXq"
     },
     {
-      "text": "Hammer",
+      "type": "text",
+      "name": "",
+      "description": "Hammer",
       "range": [
         81,
         82
       ],
       "_id": "I8oE9rBcf2PRqNpO",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.I8oE9rBcf2PRqNpO"
     },
     {
-      "text": "Method",
+      "type": "text",
+      "name": "",
+      "description": "Method",
       "range": [
         83,
         84
       ],
       "_id": "MmmMl9MPtkI80tK7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.MmmMl9MPtkI80tK7"
     },
     {
-      "text": "Clan",
+      "type": "text",
+      "name": "",
+      "description": "Clan",
       "range": [
         85,
         86
       ],
       "_id": "K202QDleyMzxzowU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.K202QDleyMzxzowU"
     },
     {
-      "text": "Terror",
+      "type": "text",
+      "name": "",
+      "description": "Terror",
       "range": [
         87,
         88
       ],
       "_id": "63XsevBmuCmW9ITZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.63XsevBmuCmW9ITZ"
     },
     {
-      "text": "State",
+      "type": "text",
+      "name": "",
+      "description": "State",
       "range": [
         89,
         90
       ],
       "_id": "g5efGz8f3zP7JZoZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.g5efGz8f3zP7JZoZ"
     },
     {
-      "text": "Wasters",
+      "type": "text",
+      "name": "",
+      "description": "Wasters",
       "range": [
         91,
         92
       ],
       "_id": "UrijLVhC22HlcrnT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.UrijLVhC22HlcrnT"
     },
     {
-      "text": "Shards",
+      "type": "text",
+      "name": "",
+      "description": "Shards",
       "range": [
         93,
         94
       ],
       "_id": "2aH8SMUJ8mTV8bmE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.2aH8SMUJ8mTV8bmE"
     },
     {
-      "text": "Moderns",
+      "type": "text",
+      "name": "",
+      "description": "Moderns",
       "range": [
         95,
         96
       ],
       "_id": "iIKSKizq0XHX3PHM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.iIKSKizq0XHX3PHM"
     },
     {
-      "text": "Harvest",
+      "type": "text",
+      "name": "",
+      "description": "Harvest",
       "range": [
         97,
         98
       ],
       "_id": "VtHk1gjyYnYC3sCN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!XWpo8CpZudwCCrqH.VtHk1gjyYnYC3sCN"
     },
     {
-      "text": "Losers",
+      "type": "text",
+      "name": "",
+      "description": "Losers",
       "range": [
         99,
         100
       ],
       "_id": "TihAp8jSbCOHOJ2c",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

@@ -2,6 +2,12 @@
 
 [Augmented Reality Cyberpunk City Kit](https://foundryvtt.com/packages/augmented-reality-foundry)
 
+## [2.0.0](https://github.com/jendave/augmented-reality/blob/main/CHANGELOG.md) (2026-12-15)
+
+* Fix typos in the oracle tables.
+* Update the oracle tables to the Foundry v13 table result format.
+* Update the macros so they no longer log deprecation warnings in Foundry v13 and v14.
+
 ## [1.1.1](https://github.com/jendave/augmented-reality/blob/main/CHANGELOG.md) (2026-08-07)
 
 * Add "Roll twice" and "Roll three times" functionality to tables.

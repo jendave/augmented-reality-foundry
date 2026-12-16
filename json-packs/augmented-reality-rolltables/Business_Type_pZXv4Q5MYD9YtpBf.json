@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "3D Printshop",
+      "type": "text",
+      "name": "",
+      "description": "3D Printshop",
       "range": [
         1,
         1
       ],
       "_id": "dKgnZdk4kQYO4mDs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.dKgnZdk4kQYO4mDs"
     },
     {
-      "text": "AR Designer",
+      "type": "text",
+      "name": "",
+      "description": "AR Designer",
       "range": [
         2,
         2
       ],
       "_id": "cDApy5dleEa7OCCB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.cDApy5dleEa7OCCB"
     },
     {
-      "text": "City-Farm Stack",
+      "type": "text",
+      "name": "",
+      "description": "City-Farm Stack",
       "range": [
         3,
         3
       ],
       "_id": "i2xXEgyHdl7wn70Y",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.i2xXEgyHdl7wn70Y"
     },
     {
-      "text": "Cyber Support",
+      "type": "text",
+      "name": "",
+      "description": "Cyber Support",
       "range": [
         4,
         4
       ],
       "_id": "s0nD8DHy0f14eT32",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.s0nD8DHy0f14eT32"
     },
     {
-      "text": "Info Bank",
+      "type": "text",
+      "name": "",
+      "description": "Info Bank",
       "range": [
         5,
         5
       ],
       "_id": "0vMuwdQ2vla6IcDN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.0vMuwdQ2vla6IcDN"
     },
     {
-      "text": "Assist Frames",
+      "type": "text",
+      "name": "",
+      "description": "Assist Frames",
       "range": [
         6,
         6
       ],
       "_id": "ghCb4J0OaSmlMMKZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.ghCb4J0OaSmlMMKZ"
     },
     {
-      "text": "Retro Crafts",
+      "type": "text",
+      "name": "",
+      "description": "Retro Crafts",
       "range": [
         7,
         7
       ],
       "_id": "uCnOMVMBnjhQXCCz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.uCnOMVMBnjhQXCCz"
     },
     {
-      "text": "SCOP (Single Cell Organic Proteins) Franchise",
+      "type": "text",
+      "name": "",
+      "description": "SCOP (Single Cell Organic Proteins) Franchise",
       "range": [
         8,
         8
       ],
       "_id": "ICZ1TPSEzjwNbaxM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.ICZ1TPSEzjwNbaxM"
     },
     {
-      "text": "Sim Sense",
+      "type": "text",
+      "name": "",
+      "description": "Sim Sense",
       "range": [
         9,
         9
       ],
       "_id": "qek3ujVOlrZ9CpEt",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!pZXv4Q5MYD9YtpBf.qek3ujVOlrZ9CpEt"
     },
     {
-      "text": "Puppet Rental",
+      "type": "text",
+      "name": "",
+      "description": "Puppet Rental",
       "range": [
         10,
         10
       ],
       "_id": "JPgm6TbY8tA7umth",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

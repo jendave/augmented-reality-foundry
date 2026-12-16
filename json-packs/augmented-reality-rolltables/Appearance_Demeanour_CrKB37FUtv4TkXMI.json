@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Boxy, plain, emotion suppression chips",
+      "type": "text",
+      "name": "",
+      "description": "Boxy, plain, emotion suppression chips",
       "range": [
         1,
         2
       ],
       "_id": "g59scNon1iqgUJU1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.g59scNon1iqgUJU1"
     },
     {
-      "text": "Skinny jeans, vinyl bomber jacket, joker",
+      "type": "text",
+      "name": "",
+      "description": "Skinny jeans, vinyl bomber jacket, joker",
       "range": [
         3,
         4
       ],
       "_id": "UYMS8cv6gr7c35tX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.UYMS8cv6gr7c35tX"
     },
     {
-      "text": "Elfin, humourless, pale duster, blue hair",
+      "type": "text",
+      "name": "",
+      "description": "Elfin, humourless, pale duster, blue hair",
       "range": [
         5,
         6
       ],
       "_id": "CbBc8sYJzS7zpUeF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.CbBc8sYJzS7zpUeF"
     },
     {
-      "text": "Muscular, balding, sophisticated, diligent",
+      "type": "text",
+      "name": "",
+      "description": "Muscular, balding, sophisticated, diligent",
       "range": [
         7,
         8
       ],
       "_id": "CnoK6AmiS2qQNGcS",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.CnoK6AmiS2qQNGcS"
     },
     {
-      "text": "Well groomed, youthful, boastful, snob",
+      "type": "text",
+      "name": "",
+      "description": "Well groomed, youthful, boastful, snob",
       "range": [
         9,
         10
       ],
       "_id": "ixXKPIGeztczpseD",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.ixXKPIGeztczpseD"
     },
     {
-      "text": "Ostentatious, traditional, bearded, careful",
+      "type": "text",
+      "name": "",
+      "description": "Ostentatious, traditional, bearded, careful",
       "range": [
         11,
         12
       ],
       "_id": "c2aGuKVsdTS7v6HB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.c2aGuKVsdTS7v6HB"
     },
     {
-      "text": "Blistered, strong cologne, shiny blue suit",
+      "type": "text",
+      "name": "",
+      "description": "Blistered, strong cologne, shiny blue suit",
       "range": [
         13,
         14
       ],
       "_id": "mFH9WzxzzjIPrRdQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.mFH9WzxzzjIPrRdQ"
     },
     {
-      "text": "Willowy, hauntingly beautiful, kimonos",
+      "type": "text",
+      "name": "",
+      "description": "Willowy, hauntingly beautiful, kimonos",
       "range": [
         15,
         16
       ],
       "_id": "QqQCHeMdsEKrA8ug",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.QqQCHeMdsEKrA8ug"
     },
     {
-      "text": "Tall, lithe and busty, probing, determined",
+      "type": "text",
+      "name": "",
+      "description": "Tall, lithe and busty, probing, determined",
       "range": [
         17,
         18
       ],
       "_id": "ca6nsZvlRPUHxeej",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.ca6nsZvlRPUHxeej"
     },
     {
-      "text": "Oily, obsequious, formal and spiteful",
+      "type": "text",
+      "name": "",
+      "description": "Oily, obsequious, formal and spiteful",
       "range": [
         19,
         20
       ],
       "_id": "kWKP2eIWclKsZltg",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.kWKP2eIWclKsZltg"
     },
     {
-      "text": "Pale, shaky, numerous vehicle link plugs",
+      "type": "text",
+      "name": "",
+      "description": "Pale, shaky, numerous vehicle link plugs",
       "range": [
         21,
         22
       ],
       "_id": "kwIjvdllpGqDi9lI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.kwIjvdllpGqDi9lI"
     },
     {
-      "text": "Approachable, guarded, sharp dresser",
+      "type": "text",
+      "name": "",
+      "description": "Approachable, guarded, sharp dresser",
       "range": [
         23,
         24
       ],
       "_id": "OL5nzJfBOFFM1j92",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.OL5nzJfBOFFM1j92"
     },
     {
-      "text": "Shaven head, grey suit, bulky, sombre",
+      "type": "text",
+      "name": "",
+      "description": "Shaven head, grey suit, bulky, sombre",
       "range": [
         25,
         26
       ],
       "_id": "KBhdMmIaaewUtG8j",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.KBhdMmIaaewUtG8j"
     },
     {
-      "text": "Exhibitionist, tease, clear vinyl raincoat",
+      "type": "text",
+      "name": "",
+      "description": "Exhibitionist, tease, clear vinyl raincoat",
       "range": [
         27,
         28
       ],
       "_id": "d9irc6md28f3AERh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.d9irc6md28f3AERh"
     },
     {
-      "text": "Fat, confident, well-mannered, Mao suits",
+      "type": "text",
+      "name": "",
+      "description": "Fat, confident, well-mannered, Mao suits",
       "range": [
         29,
         30
       ],
       "_id": "bDENFqyCnnDAqyVN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.bDENFqyCnnDAqyVN"
     },
     {
-      "text": "Geisha-chic, teenage girl, dark eyed, cold",
+      "type": "text",
+      "name": "",
+      "description": "Geisha-chic, teenage girl, dark eyed, cold",
       "range": [
         31,
         32
       ],
       "_id": "PFZKRLTBGuCZIdPL",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.PFZKRLTBGuCZIdPL"
     },
     {
-      "text": "Deep turquoise leather coat, friendly",
+      "type": "text",
+      "name": "",
+      "description": "Deep turquoise leather coat, friendly",
       "range": [
         33,
         34
       ],
       "_id": "6enpL3PpGZ6NZBDy",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.6enpL3PpGZ6NZBDy"
     },
     {
-      "text": "Impeccably dressed, punctual, vindictive",
+      "type": "text",
+      "name": "",
+      "description": "Impeccably dressed, punctual, vindictive",
       "range": [
         35,
         36
       ],
       "_id": "HRi7OHtn5YwIo7nz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.HRi7OHtn5YwIo7nz"
     },
     {
-      "text": "Neo-romantic floppy fringe, tux, relaxed",
+      "type": "text",
+      "name": "",
+      "description": "Neo-romantic floppy fringe, tux, relaxed",
       "range": [
         37,
         38
       ],
       "_id": "i3Uogfvb3hlcJ83F",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.i3Uogfvb3hlcJ83F"
     },
     {
-      "text": "Nervous, cautious, trenchcoat, greasy hair",
+      "type": "text",
+      "name": "",
+      "description": "Nervous, cautious, trenchcoat, greasy hair",
       "range": [
         39,
         40
       ],
       "_id": "83CZqS82sv5f92dK",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.83CZqS82sv5f92dK"
     },
     {
-      "text": "Tired and frazzled, thinning curly hair, fat",
+      "type": "text",
+      "name": "",
+      "description": "Tired and frazzled, thinning curly hair, fat",
       "range": [
         41,
         42
       ],
       "_id": "AeY4D0yUZvz7d0Ic",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.AeY4D0yUZvz7d0Ic"
     },
     {
-      "text": "Tech-savvy, confident, ebony skinned",
+      "type": "text",
+      "name": "",
+      "description": "Tech-savvy, confident, ebony skinned",
       "range": [
         43,
         44
       ],
       "_id": "0NW3uJmcGrn3nXWs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.0NW3uJmcGrn3nXWs"
     },
     {
-      "text": "Arrogant, condescending, casual dress",
+      "type": "text",
+      "name": "",
+      "description": "Arrogant, condescending, casual dress",
       "range": [
         45,
         46
       ],
       "_id": "XZL6YcBvYEiQL2Tm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.XZL6YcBvYEiQL2Tm"
     },
     {
-      "text": "Inappropriate, knowledgeable, on-trend",
+      "type": "text",
+      "name": "",
+      "description": "Inappropriate, knowledgeable, on-trend",
       "range": [
         47,
         48
       ],
       "_id": "NEmbBcT3zjOgOjkS",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.NEmbBcT3zjOgOjkS"
     },
     {
-      "text": "Small, unwashed, world weary, tired",
+      "type": "text",
+      "name": "",
+      "description": "Small, unwashed, world weary, tired",
       "range": [
         49,
         50
       ],
       "_id": "WnHSmUofeRqwKuLI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.WnHSmUofeRqwKuLI"
     },
     {
-      "text": "Black suits &amp; shirts, gold tie, aggressive",
+      "type": "text",
+      "name": "",
+      "description": "Black suits &amp; shirts, gold tie, aggressive",
       "range": [
         51,
         52
       ],
       "_id": "l9EqJM2y0pNBRwHY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.l9EqJM2y0pNBRwHY"
     },
     {
-      "text": "Limps, thin-limbed, pastey, loose silks",
+      "type": "text",
+      "name": "",
+      "description": "Limps, thin-limbed, pastey, loose silks",
       "range": [
         53,
         54
       ],
       "_id": "5dodFvXjKGaT2Nbx",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.5dodFvXjKGaT2Nbx"
     },
     {
-      "text": "Conservative trouser suits, on edge, delays",
+      "type": "text",
+      "name": "",
+      "description": "Conservative trouser suits, on edge, delays",
       "range": [
         55,
         56
       ],
       "_id": "3PRlMgQ0IizcnUZA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.3PRlMgQ0IizcnUZA"
     },
     {
-      "text": "Seductive, elegant, hot tempered, black",
+      "type": "text",
+      "name": "",
+      "description": "Seductive, elegant, hot tempered, black",
       "range": [
         57,
         58
       ],
       "_id": "6YgWkWEUnHjOlkoD",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.6YgWkWEUnHjOlkoD"
     },
     {
-      "text": "Easily pleased, layered hoodies, shades",
+      "type": "text",
+      "name": "",
+      "description": "Easily pleased, layered hoodies, shades",
       "range": [
         59,
         60
       ],
       "_id": "a6OrIR91p9lJNC2d",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.a6OrIR91p9lJNC2d"
     },
     {
-      "text": "Middle-aged, dark denim, big revolvers",
+      "type": "text",
+      "name": "",
+      "description": "Middle-aged, dark denim, big revolvers",
       "range": [
         61,
         62
       ],
       "_id": "oUgep8x7ac1ryAeO",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.oUgep8x7ac1ryAeO"
     },
     {
-      "text": "Flamboyant, mincing, fidgets, gloved",
+      "type": "text",
+      "name": "",
+      "description": "Flamboyant, mincing, fidgets, gloved",
       "range": [
         63,
         64
       ],
       "_id": "N50RhB6LMKfm925P",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.N50RhB6LMKfm925P"
     },
     {
-      "text": "Grubby punk, pumped, baritone voice",
+      "type": "text",
+      "name": "",
+      "description": "Grubby punk, pumped, baritone voice",
       "range": [
         65,
         66
       ],
       "_id": "fUAXNKwxAgpUl5ES",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.fUAXNKwxAgpUl5ES"
     },
     {
-      "text": "Oversized army jacket, cigars, big gun",
+      "type": "text",
+      "name": "",
+      "description": "Oversized army jacket, cigars, big gun",
       "range": [
         67,
         68
       ],
       "_id": "inenM8sqR7qV57eh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.inenM8sqR7qV57eh"
     },
     {
-      "text": "Chunky, crumpled suit, sweaty, balding",
+      "type": "text",
+      "name": "",
+      "description": "Chunky, crumpled suit, sweaty, balding",
       "range": [
         69,
         70
       ],
       "_id": "sCUwgco4zIWWh4PN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.sCUwgco4zIWWh4PN"
     },
     {
-      "text": "Sergio Tacchini track suits, anxious, tag",
+      "type": "text",
+      "name": "",
+      "description": "Sergio Tacchini track suits, anxious, tag",
       "range": [
         71,
         72
       ],
       "_id": "gkPkiJheDMN9Lrt7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.gkPkiJheDMN9Lrt7"
     },
     {
-      "text": "Expensive shirts, gold rings, robotic",
+      "type": "text",
+      "name": "",
+      "description": "Expensive shirts, gold rings, robotic",
       "range": [
         73,
         74
       ],
       "_id": "Yh2LTbEvdxo7C2o0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.Yh2LTbEvdxo7C2o0"
     },
     {
-      "text": "Smoker, inscrutable, leisure suits, clean",
+      "type": "text",
+      "name": "",
+      "description": "Smoker, inscrutable, leisure suits, clean",
       "range": [
         75,
         76
       ],
       "_id": "bioWdxRU2hUJXnKw",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.bioWdxRU2hUJXnKw"
     },
     {
-      "text": "Reeks of booze, dirty jeans, serious",
+      "type": "text",
+      "name": "",
+      "description": "Reeks of booze, dirty jeans, serious",
       "range": [
         77,
         78
       ],
       "_id": "575n4Sx4W6YKBSyP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.575n4Sx4W6YKBSyP"
     },
     {
-      "text": "Soft face, scarlett bobbed hair, ruthless",
+      "type": "text",
+      "name": "",
+      "description": "Soft face, scarlett bobbed hair, ruthless",
       "range": [
         79,
         80
       ],
       "_id": "S9FvY7NMp0VHnt1v",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.S9FvY7NMp0VHnt1v"
     },
     {
-      "text": "Monovisor, suit, raincoat, katana, calm",
+      "type": "text",
+      "name": "",
+      "description": "Monovisor, suit, raincoat, katana, calm",
       "range": [
         81,
         82
       ],
       "_id": "DJwVqAMqqk8EoXCW",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.DJwVqAMqqk8EoXCW"
     },
     {
-      "text": "Turtle necks, chrome hands, wild eyed",
+      "type": "text",
+      "name": "",
+      "description": "Turtle necks, chrome hands, wild eyed",
       "range": [
         83,
         84
       ],
       "_id": "UqXECiEB7SCped2b",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.UqXECiEB7SCped2b"
     },
     {
-      "text": "Old, emaciated, bitter and suicidal",
+      "type": "text",
+      "name": "",
+      "description": "Old, emaciated, bitter and suicidal",
       "range": [
         85,
         86
       ],
       "_id": "joLOTk5L3PSK8pLY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.joLOTk5L3PSK8pLY"
     },
     {
-      "text": "Hawaiian shirts, cargo pants, gregarious",
+      "type": "text",
+      "name": "",
+      "description": "Hawaiian shirts, cargo pants, gregarious",
       "range": [
         87,
         88
       ],
       "_id": "vzNpA4eaUOTQTEnu",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.vzNpA4eaUOTQTEnu"
     },
     {
-      "text": "Squat, solid, stubbled chin, dark vinyl coat",
+      "type": "text",
+      "name": "",
+      "description": "Squat, solid, stubbled chin, dark vinyl coat",
       "range": [
         89,
         90
       ],
       "_id": "68g5wm0BzKrDBgFF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.68g5wm0BzKrDBgFF"
     },
     {
-      "text": "Enthusiastic, knitwear, sandals, ponytail",
+      "type": "text",
+      "name": "",
+      "description": "Enthusiastic, knitwear, sandals, ponytail",
       "range": [
         91,
         92
       ],
       "_id": "7iwJ4PhyS2pJh5xi",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.7iwJ4PhyS2pJh5xi"
     },
     {
-      "text": "Coffee-skinned, afro weave, violet lipstick",
+      "type": "text",
+      "name": "",
+      "description": "Coffee-skinned, afro weave, violet lipstick",
       "range": [
         93,
         94
       ],
       "_id": "OOat9YoWbP7aKyow",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.OOat9YoWbP7aKyow"
     },
     {
-      "text": "Coverall, micro tools, air hypo, giddy",
+      "type": "text",
+      "name": "",
+      "description": "Coverall, micro tools, air hypo, giddy",
       "range": [
         95,
         96
       ],
       "_id": "NU0jagv4NGZqZt0X",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.NU0jagv4NGZqZt0X"
     },
     {
-      "text": "Tall, lean, narrow-faced, red suit, dreads",
+      "type": "text",
+      "name": "",
+      "description": "Tall, lean, narrow-faced, red suit, dreads",
       "range": [
         97,
         98
       ],
       "_id": "XZFOcQcPsrBLBSxM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!CrKB37FUtv4TkXMI.XZFOcQcPsrBLBSxM"
     },
     {
-      "text": "Long black hair, goatee, lethargic, cynical",
+      "type": "text",
+      "name": "",
+      "description": "Long black hair, goatee, lethargic, cynical",
       "range": [
         99,
         100
       ],
       "_id": "DDQFeQXOoJyc2D9f",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

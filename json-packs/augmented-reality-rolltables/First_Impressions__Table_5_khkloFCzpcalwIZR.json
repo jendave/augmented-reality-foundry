@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Obvious cosmetic surgeries",
+      "type": "text",
+      "name": "",
+      "description": "Obvious cosmetic surgeries",
       "range": [
         1,
         1
       ],
       "_id": "j0FKa4Ji4W7qM7R0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.j0FKa4Ji4W7qM7R0"
     },
     {
-      "text": "White enamel cyberlimb; expensive",
+      "type": "text",
+      "name": "",
+      "description": "White enamel cyberlimb; expensive",
       "range": [
         2,
         2
       ],
       "_id": "KRUOozYJbBHqHlpU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.KRUOozYJbBHqHlpU"
     },
     {
-      "text": "Gangsta bling, lisps, friendly",
+      "type": "text",
+      "name": "",
+      "description": "Gangsta bling, lisps, friendly",
       "range": [
         3,
         3
       ],
       "_id": "BTdchyqpJpAinphN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.BTdchyqpJpAinphN"
     },
     {
-      "text": "Permanent plastic rictus grin",
+      "type": "text",
+      "name": "",
+      "description": "Permanent plastic rictus grin",
       "range": [
         4,
         4
       ],
       "_id": "5yaqajhYn3X4UP3r",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.5yaqajhYn3X4UP3r"
     },
     {
-      "text": "Highly strung, with overly long fingers",
+      "type": "text",
+      "name": "",
+      "description": "Highly strung, with overly long fingers",
       "range": [
         5,
         5
       ],
       "_id": "xaPltXUp1305en4B",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.xaPltXUp1305en4B"
     },
     {
-      "text": "Pushed for time, bulky backpack",
+      "type": "text",
+      "name": "",
+      "description": "Pushed for time, bulky backpack",
       "range": [
         6,
         6
       ],
       "_id": "sbB4Qi47myEApR6s",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.sbB4Qi47myEApR6s"
     },
     {
-      "text": "Poorly groomed, with a raspy voice",
+      "type": "text",
+      "name": "",
+      "description": "Poorly groomed, with a raspy voice",
       "range": [
         7,
         7
       ],
       "_id": "n88EB14i6Rnj9zCB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.n88EB14i6Rnj9zCB"
     },
     {
-      "text": "Focussed on AR, poor listener",
+      "type": "text",
+      "name": "",
+      "description": "Focussed on AR, poor listener",
       "range": [
         8,
         8
       ],
       "_id": "JK8C6El2O0xer44h",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.JK8C6El2O0xer44h"
     },
     {
-      "text": "Workwear under overcoat, nods sagely",
+      "type": "text",
+      "name": "",
+      "description": "Workwear under overcoat, nods sagely",
       "range": [
         9,
         9
       ],
       "_id": "SUHx9vC3eNHk2UQg",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!khkloFCzpcalwIZR.SUHx9vC3eNHk2UQg"
     },
     {
-      "text": "Thick foreign accent, glowing optics",
+      "type": "text",
+      "name": "",
+      "description": "Thick foreign accent, glowing optics",
       "range": [
         10,
         10
       ],
       "_id": "CLeouhCQG7B4YY3W",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

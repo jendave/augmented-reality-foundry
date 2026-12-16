@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Acts deaf but isn't, knows people",
+      "type": "text",
+      "name": "",
+      "description": "Acts deaf but isn't, knows people",
       "range": [
         1,
         1
       ],
       "_id": "pr5stXqPsNPug0me",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.pr5stXqPsNPug0me"
     },
     {
-      "text": "Boxy e-cig, coat/hoodie, mirrorshades",
+      "type": "text",
+      "name": "",
+      "description": "Boxy e-cig, coat/hoodie, mirrorshades",
       "range": [
         2,
         2
       ],
       "_id": "PGAYCjyqymdV5zf3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.PGAYCjyqymdV5zf3"
     },
     {
-      "text": "Shy and apologetic, rubber raincoat",
+      "type": "text",
+      "name": "",
+      "description": "Shy and apologetic, rubber raincoat",
       "range": [
         3,
         3
       ],
       "_id": "vxsGx5494CmdPqru",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.vxsGx5494CmdPqru"
     },
     {
-      "text": "Oily skin, constantly checks watch",
+      "type": "text",
+      "name": "",
+      "description": "Oily skin, constantly checks watch",
       "range": [
         4,
         4
       ],
       "_id": "n1dqqKel1J2bhzSi",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.n1dqqKel1J2bhzSi"
     },
     {
-      "text": "Oddball dress sense, way too literal",
+      "type": "text",
+      "name": "",
+      "description": "Oddball dress sense, way too literal",
       "range": [
         5,
         5
       ],
       "_id": "llDhVVTVMaSXJjb0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.llDhVVTVMaSXJjb0"
     },
     {
-      "text": "Long hair, metal fan in downtime",
+      "type": "text",
+      "name": "",
+      "description": "Long hair, metal fan in downtime",
       "range": [
         6,
         6
       ],
       "_id": "lNWtbJTBsnb57sNe",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.lNWtbJTBsnb57sNe"
     },
     {
-      "text": "Trashy, overtly sexual, self-loathing",
+      "type": "text",
+      "name": "",
+      "description": "Trashy, overtly sexual, self-loathing",
       "range": [
         7,
         7
       ],
       "_id": "Ea1mRiKBF50vANDm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.Ea1mRiKBF50vANDm"
     },
     {
-      "text": "Overclocked nervous system, sweats",
+      "type": "text",
+      "name": "",
+      "description": "Overclocked nervous system, sweats",
       "range": [
         8,
         8
       ],
       "_id": "xHY4BKxKGbBHffxy",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.xHY4BKxKGbBHffxy"
     },
     {
-      "text": "Conservative, business-like",
+      "type": "text",
+      "name": "",
+      "description": "Conservative, business-like",
       "range": [
         9,
         9
       ],
       "_id": "qaPJhaKwDbd4jBMX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!PVTaRhFFts73EzHR.qaPJhaKwDbd4jBMX"
     },
     {
-      "text": "Toned, adjusts latest style clothes",
+      "type": "text",
+      "name": "",
+      "description": "Toned, adjusts latest style clothes",
       "range": [
         10,
         10
       ],
       "_id": "gywggWBNFC3ZnEVQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

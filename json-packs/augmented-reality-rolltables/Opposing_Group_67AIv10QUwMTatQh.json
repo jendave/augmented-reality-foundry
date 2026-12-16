@@ -3,140 +3,140 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Media Web",
+      "type": "text",
+      "name": "",
+      "description": "Media Web",
       "range": [
         1,
         1
       ],
       "_id": "a9BM7iR6e25Uitp9",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.a9BM7iR6e25Uitp9"
     },
     {
-      "text": "Indentured Workers",
+      "type": "text",
+      "name": "",
+      "description": "Indentured Workers",
       "range": [
         2,
         2
       ],
       "_id": "qKyJO4ntC3NSaYEx",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.qKyJO4ntC3NSaYEx"
     },
     {
-      "text": "Transient Clan",
+      "type": "text",
+      "name": "",
+      "description": "Transient Clan",
       "range": [
         3,
         3
       ],
       "_id": "Q9B8IGTosM7tcrth",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.Q9B8IGTosM7tcrth"
     },
     {
-      "text": "Drug Dealers",
+      "type": "text",
+      "name": "",
+      "description": "Drug Dealers",
       "range": [
         4,
         4
       ],
       "_id": "ppleNS9Rb9XPOWlz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.ppleNS9Rb9XPOWlz"
     },
     {
-      "text": "Criminal Syndicate",
+      "type": "text",
+      "name": "",
+      "description": "Criminal Syndicate",
       "range": [
         5,
         5
       ],
       "_id": "xONrOmVacK2en7EY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.xONrOmVacK2en7EY"
     },
     {
-      "text": "Solo Condotta/PMC (see Guns For Hire)",
+      "type": "text",
+      "name": "",
+      "description": "Solo Condotta/PMC (see Guns For Hire)",
       "range": [
         6,
         6
       ],
       "_id": "uWHKN1xmAq6LaK9m",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.uWHKN1xmAq6LaK9m"
     },
     {
-      "text": "Netrunner Collective (see Hackers &amp; Slicers)",
+      "type": "text",
+      "name": "",
+      "description": "Netrunner Collective (see Hackers &amp; Slicers)",
       "range": [
         7,
         7
       ],
       "_id": "4AzR5FpMmoXRNExT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.4AzR5FpMmoXRNExT"
     },
     {
-      "text": "Fixer Network (see Fixers &amp; Facemen)",
+      "type": "text",
+      "name": "",
+      "description": "Fixer Network (see Fixers &amp; Facemen)",
       "range": [
         8,
         8
       ],
       "_id": "h7AhSIFBjodBnKtY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.h7AhSIFBjodBnKtY"
     },
     {
-      "text": "Corporate Aristocrat (See Corporate Aristocrats)",
+      "type": "text",
+      "name": "",
+      "description": "Corporate Aristocrat (See Corporate Aristocrats)",
       "range": [
         9,
         9
       ],
       "_id": "nU87t5ROXXNYNcBf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!67AIv10QUwMTatQh.nU87t5ROXXNYNcBf"
     },
     {
-      "text": "Street Gang (see Urban Tribes: Street Gangs)",
+      "type": "text",
+      "name": "",
+      "description": "Street Gang (see Urban Tribes: Street Gangs)",
       "range": [
         10,
         10
       ],
       "_id": "IUwLCe97ondVD5Fc",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

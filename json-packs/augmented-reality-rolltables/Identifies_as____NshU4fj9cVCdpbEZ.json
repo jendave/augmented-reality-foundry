@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Gay Male",
+      "type": "text",
+      "name": "",
+      "description": "Gay Male",
       "range": [
         1,
         1
       ],
       "_id": "MsyIwwgFMbrAwZ8u",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.MsyIwwgFMbrAwZ8u"
     },
     {
-      "text": "Cis Straight Female",
+      "type": "text",
+      "name": "",
+      "description": "Cis Straight Female",
       "range": [
         2,
         2
       ],
       "_id": "BXAfPkJnjw7P9O1Z",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.BXAfPkJnjw7P9O1Z"
     },
     {
-      "text": "Asexual",
+      "type": "text",
+      "name": "",
+      "description": "Asexual",
       "range": [
         3,
         3
       ],
       "_id": "cTJjdrq3FgodMryj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.cTJjdrq3FgodMryj"
     },
     {
-      "text": "Adaptable (cybernetics)",
+      "type": "text",
+      "name": "",
+      "description": "Adaptable (cybernetics)",
       "range": [
         4,
         4
       ],
       "_id": "tGzYUIfWqlqW7Rxm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.tGzYUIfWqlqW7Rxm"
     },
     {
-      "text": "Bisexual Female",
+      "type": "text",
+      "name": "",
+      "description": "Bisexual Female",
       "range": [
         5,
         5
       ],
       "_id": "4FqlPhXWFjVVKb9K",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.4FqlPhXWFjVVKb9K"
     },
     {
-      "text": "Cis Straight Male",
+      "type": "text",
+      "name": "",
+      "description": "Cis Straight Male",
       "range": [
         6,
         6
       ],
       "_id": "gwOLqaGLz9QMJxRx",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.gwOLqaGLz9QMJxRx"
     },
     {
-      "text": "Gay Female",
+      "type": "text",
+      "name": "",
+      "description": "Gay Female",
       "range": [
         7,
         7
       ],
       "_id": "XNZP8K76W2YA1QoG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.XNZP8K76W2YA1QoG"
     },
     {
-      "text": "Bisexual Male",
+      "type": "text",
+      "name": "",
+      "description": "Bisexual Male",
       "range": [
         8,
         8
       ],
       "_id": "oS61BYTJYOFqWhZ5",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.oS61BYTJYOFqWhZ5"
     },
     {
-      "text": "Pansexual Male",
+      "type": "text",
+      "name": "",
+      "description": "Pansexual Male",
       "range": [
         9,
         9
       ],
       "_id": "VL4fJYgzmTSDxzzX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!NshU4fj9cVCdpbEZ.VL4fJYgzmTSDxzzX"
     },
     {
-      "text": "Pansexual Female",
+      "type": "text",
+      "name": "",
+      "description": "Pansexual Female",
       "range": [
         10,
         10
       ],
       "_id": "kQTBoI9ru6wdugVV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

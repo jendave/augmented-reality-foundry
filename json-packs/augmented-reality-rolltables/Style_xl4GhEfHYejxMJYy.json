@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Minimalist",
+      "type": "text",
+      "name": "",
+      "description": "Minimalist",
       "range": [
         1,
         1
       ],
       "_id": "3Qgy91wlBW9UTvix",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.3Qgy91wlBW9UTvix"
     },
     {
-      "text": "Industrial",
+      "type": "text",
+      "name": "",
+      "description": "Industrial",
       "range": [
         2,
         2
       ],
       "_id": "OXR1h7sz4j8Nbveh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.OXR1h7sz4j8Nbveh"
     },
     {
-      "text": "Shabby-Chic",
+      "type": "text",
+      "name": "",
+      "description": "Shabby-Chic",
       "range": [
         3,
         3
       ],
       "_id": "LqC9GcpthZ2KPpm8",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.LqC9GcpthZ2KPpm8"
     },
     {
-      "text": "(Bio)Organic",
+      "type": "text",
+      "name": "",
+      "description": "(Bio)Organic",
       "range": [
         4,
         4
       ],
       "_id": "6HauqXxRFdS7ONsU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.6HauqXxRFdS7ONsU"
     },
     {
-      "text": "Brushed Steel",
+      "type": "text",
+      "name": "",
+      "description": "Brushed Steel",
       "range": [
         5,
         5
       ],
       "_id": "YVHNBXUvEJiZdJGm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.YVHNBXUvEJiZdJGm"
     },
     {
-      "text": "Polymer Baroque",
+      "type": "text",
+      "name": "",
+      "description": "Polymer Baroque",
       "range": [
         6,
         6
       ],
       "_id": "MtbbRR3TC34mbPqh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.MtbbRR3TC34mbPqh"
     },
     {
-      "text": "Gothic",
+      "type": "text",
+      "name": "",
+      "description": "Gothic",
       "range": [
         7,
         7
       ],
       "_id": "8XkigEuDkxUCM0m1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.8XkigEuDkxUCM0m1"
     },
     {
-      "text": "Rustic",
+      "type": "text",
+      "name": "",
+      "description": "Rustic",
       "range": [
         8,
         8
       ],
       "_id": "UiQslTahBpGqOpSR",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.UiQslTahBpGqOpSR"
     },
     {
-      "text": "Office Beige",
+      "type": "text",
+      "name": "",
+      "description": "Office Beige",
       "range": [
         9,
         9
       ],
       "_id": "LxRJSPecq8oXd5k0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!xl4GhEfHYejxMJYy.LxRJSPecq8oXd5k0"
     },
     {
-      "text": "Hexagonal Tiles",
+      "type": "text",
+      "name": "",
+      "description": "Hexagonal Tiles",
       "range": [
         10,
         10
       ],
       "_id": "KEWZq162HgkPxWoV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

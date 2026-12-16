@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Loud Hard Sell",
+      "type": "text",
+      "name": "",
+      "description": "Loud Hard Sell",
       "range": [
         1,
         1
       ],
       "_id": "gmpJi3BRlsUZ7elI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.gmpJi3BRlsUZ7elI"
     },
     {
-      "text": "Cartoony/Manga",
+      "type": "text",
+      "name": "",
+      "description": "Cartoony/Manga",
       "range": [
         2,
         2
       ],
       "_id": "xSUvIvHRVeIdMxSQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.xSUvIvHRVeIdMxSQ"
     },
     {
-      "text": "Sexualised",
+      "type": "text",
+      "name": "",
+      "description": "Sexualised",
       "range": [
         3,
         3
       ],
       "_id": "UhFswbAgZ9uMkhK6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.UhFswbAgZ9uMkhK6"
     },
     {
-      "text": "Sophisticated",
+      "type": "text",
+      "name": "",
+      "description": "Sophisticated",
       "range": [
         4,
         4
       ],
       "_id": "lq5E8zvVX5eiQahF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.lq5E8zvVX5eiQahF"
     },
     {
-      "text": "Abstract",
+      "type": "text",
+      "name": "",
+      "description": "Abstract",
       "range": [
         5,
         5
       ],
       "_id": "6cUMyqX0CyYEqWat",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.6cUMyqX0CyYEqWat"
     },
     {
-      "text": "Humorous",
+      "type": "text",
+      "name": "",
+      "description": "Humorous",
       "range": [
         6,
         6
       ],
       "_id": "pwTsGHVbkYtFaXaQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.pwTsGHVbkYtFaXaQ"
     },
     {
-      "text": "Gender Specific",
+      "type": "text",
+      "name": "",
+      "description": "Gender Specific",
       "range": [
         7,
         7
       ],
       "_id": "7fBwgQTj1bv2GUyA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.7fBwgQTj1bv2GUyA"
     },
     {
-      "text": "Cheap",
+      "type": "text",
+      "name": "",
+      "description": "Cheap",
       "range": [
         8,
         8
       ],
       "_id": "lTwRLONWUMZuq1sA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.lTwRLONWUMZuq1sA"
     },
     {
-      "text": "Exotic/Arty",
+      "type": "text",
+      "name": "",
+      "description": "Exotic/Arty",
       "range": [
         9,
         9
       ],
       "_id": "n49pUkVsVj3riTuP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!c0UCZd2bb6vEWF4y.n49pUkVsVj3riTuP"
     },
     {
-      "text": "Aspirational",
+      "type": "text",
+      "name": "",
+      "description": "Aspirational",
       "range": [
         10,
         10
       ],
       "_id": "bZVbG9cxk2wSWJWf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

@@ -3,70 +3,70 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "City/Corporate Police - Same thing, only difference is who's paying them",
+      "type": "text",
+      "name": "",
+      "description": "City/Corporate Police - Same thing, only difference is who's paying them",
       "range": [
         1,
         4
       ],
       "_id": "vZKAejhVYmV6OhDG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!6MUwF4DBtsyKdkEN.vZKAejhVYmV6OhDG"
     },
     {
-      "text": "Corporate Security - Protecting company property, area or personnel",
+      "type": "text",
+      "name": "",
+      "description": "Corporate Security - Protecting company property, area or personnel",
       "range": [
         5,
         6
       ],
       "_id": "UH5Z4sjptgvO7QWp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!6MUwF4DBtsyKdkEN.UH5Z4sjptgvO7QWp"
     },
     {
-      "text": "Private Security Company - Commercial law enforcement contractors",
+      "type": "text",
+      "name": "",
+      "description": "Private Security Company - Commercial law enforcement contractors",
       "range": [
         7,
         8
       ],
       "_id": "ZO0bzl247vKfvAnW",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!6MUwF4DBtsyKdkEN.ZO0bzl247vKfvAnW"
     },
     {
-      "text": "Special Police Agency - Immigration/Bomb Squad/Customs/Traffic etc.",
+      "type": "text",
+      "name": "",
+      "description": "Special Police Agency - Immigration/Bomb Squad/Customs/Traffic etc.",
       "range": [
         9,
         9
       ],
       "_id": "XGZeqV3yx29v9x9T",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!6MUwF4DBtsyKdkEN.XGZeqV3yx29v9x9T"
     },
     {
-      "text": "National Police Agency - FBI/FSB or Militarized Police (eg: Guardia Civil/MPs)",
+      "type": "text",
+      "name": "",
+      "description": "National Police Agency - FBI/FSB or Militarized Police (eg: Guardia Civil/MPs)",
       "range": [
         10,
         10
       ],
       "_id": "lwfbdnR77tm53vbI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

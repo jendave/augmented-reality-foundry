@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Friendly/helpful",
+      "type": "text",
+      "name": "",
+      "description": "Friendly/helpful",
       "range": [
         1,
         2
       ],
       "_id": "WGeBXlBT7SqRdPCU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.WGeBXlBT7SqRdPCU"
     },
     {
-      "text": "Aggressive",
+      "type": "text",
+      "name": "",
+      "description": "Aggressive",
       "range": [
         3,
         4
       ],
       "_id": "bUIaydhcy8CqgoIT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.bUIaydhcy8CqgoIT"
     },
     {
-      "text": "Detached/Bored",
+      "type": "text",
+      "name": "",
+      "description": "Detached/Bored",
       "range": [
         5,
         6
       ],
       "_id": "mSY1O7HTIz84RuKu",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.mSY1O7HTIz84RuKu"
     },
     {
-      "text": "Robotic",
+      "type": "text",
+      "name": "",
+      "description": "Robotic",
       "range": [
         7,
         8
       ],
       "_id": "GbFYSq1B9BasdJpy",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.GbFYSq1B9BasdJpy"
     },
     {
-      "text": "Overly Cautious",
+      "type": "text",
+      "name": "",
+      "description": "Overly Cautious",
       "range": [
         9,
         10
       ],
       "_id": "YXtOVXO6NFOV9YV1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.YXtOVXO6NFOV9YV1"
     },
     {
-      "text": "Humorous",
+      "type": "text",
+      "name": "",
+      "description": "Humorous",
       "range": [
         11,
         12
       ],
       "_id": "w0Ilshe7SULhG4DZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.w0Ilshe7SULhG4DZ"
     },
     {
-      "text": "Inquisitive/Nosy",
+      "type": "text",
+      "name": "",
+      "description": "Inquisitive/Nosy",
       "range": [
         13,
         14
       ],
       "_id": "FAwxZGTyxnSa4kS3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.FAwxZGTyxnSa4kS3"
     },
     {
-      "text": "Drunk/Stoned",
+      "type": "text",
+      "name": "",
+      "description": "Drunk/Stoned",
       "range": [
         15,
         16
       ],
       "_id": "nky5RiK7TNUWcCh1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.nky5RiK7TNUWcCh1"
     },
     {
-      "text": "Uncommunicative",
+      "type": "text",
+      "name": "",
+      "description": "Uncommunicative",
       "range": [
         17,
         18
       ],
       "_id": "CBQsUEQNKS86WG2X",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.CBQsUEQNKS86WG2X"
     },
     {
-      "text": "Extremely Positive",
+      "type": "text",
+      "name": "",
+      "description": "Extremely Positive",
       "range": [
         19,
         20
       ],
       "_id": "mhlg3nSiNxnTg4r1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.mhlg3nSiNxnTg4r1"
     },
     {
-      "text": "Surly",
+      "type": "text",
+      "name": "",
+      "description": "Surly",
       "range": [
         21,
         22
       ],
       "_id": "oYvZazt3PN3KeZNm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.oYvZazt3PN3KeZNm"
     },
     {
-      "text": "Lecherous",
+      "type": "text",
+      "name": "",
+      "description": "Lecherous",
       "range": [
         23,
         24
       ],
       "_id": "HY6JIm6URdp5IdpO",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.HY6JIm6URdp5IdpO"
     },
     {
-      "text": "Servile",
+      "type": "text",
+      "name": "",
+      "description": "Servile",
       "range": [
         25,
         26
       ],
       "_id": "oqcPS1xJRKYU8emU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.oqcPS1xJRKYU8emU"
     },
     {
-      "text": "Superstitious",
+      "type": "text",
+      "name": "",
+      "description": "Superstitious",
       "range": [
         27,
         28
       ],
       "_id": "fyeUnnKeOniD2chX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.fyeUnnKeOniD2chX"
     },
     {
-      "text": "Abrupt",
+      "type": "text",
+      "name": "",
+      "description": "Abrupt",
       "range": [
         29,
         30
       ],
       "_id": "iI0kaZbJ1uAu3jq1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.iI0kaZbJ1uAu3jq1"
     },
     {
-      "text": "Devout/religious",
+      "type": "text",
+      "name": "",
+      "description": "Devout/religious",
       "range": [
         31,
         32
       ],
       "_id": "xMLnuDX3DovCQDTQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.xMLnuDX3DovCQDTQ"
     },
     {
-      "text": "Boastful",
+      "type": "text",
+      "name": "",
+      "description": "Boastful",
       "range": [
         33,
         34
       ],
       "_id": "HQkErBbSC8nkEaQT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.HQkErBbSC8nkEaQT"
     },
     {
-      "text": "Flamboyant",
+      "type": "text",
+      "name": "",
+      "description": "Flamboyant",
       "range": [
         35,
         36
       ],
       "_id": "dwDDN45HN5OcrL7q",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.dwDDN45HN5OcrL7q"
     },
     {
-      "text": "Careless/Clumsy",
+      "type": "text",
+      "name": "",
+      "description": "Careless/Clumsy",
       "range": [
         37,
         38
       ],
       "_id": "URYQoEAA2fIpjPGn",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.URYQoEAA2fIpjPGn"
     },
     {
-      "text": "Suicidal",
+      "type": "text",
+      "name": "",
+      "description": "Suicidal",
       "range": [
         39,
         40
       ],
       "_id": "PyxJQqfbbUzeLK5t",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.PyxJQqfbbUzeLK5t"
     },
     {
-      "text": "Distracted",
+      "type": "text",
+      "name": "",
+      "description": "Distracted",
       "range": [
         41,
         42
       ],
       "_id": "OKOkgcI5bCHXK2Ct",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.OKOkgcI5bCHXK2Ct"
     },
     {
-      "text": "Cynical",
+      "type": "text",
+      "name": "",
+      "description": "Cynical",
       "range": [
         43,
         44
       ],
       "_id": "H5vKl2eUrnWUWafq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.H5vKl2eUrnWUWafq"
     },
     {
-      "text": "Has Tourettes",
+      "type": "text",
+      "name": "",
+      "description": "Has Tourettes",
       "range": [
         45,
         46
       ],
       "_id": "xJNLLyqZCSXddBoN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.xJNLLyqZCSXddBoN"
     },
     {
-      "text": "Argumentative",
+      "type": "text",
+      "name": "",
+      "description": "Argumentative",
       "range": [
         47,
         48
       ],
       "_id": "fTbtdVWgbO3VohVb",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.fTbtdVWgbO3VohVb"
     },
     {
-      "text": "Unpredictable",
+      "type": "text",
+      "name": "",
+      "description": "Unpredictable",
       "range": [
         49,
         50
       ],
       "_id": "wNIAQ2B6505WrFnn",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.wNIAQ2B6505WrFnn"
     },
     {
-      "text": "Nervous",
+      "type": "text",
+      "name": "",
+      "description": "Nervous",
       "range": [
         51,
         52
       ],
       "_id": "v5VwWiS2osVRh5uf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.v5VwWiS2osVRh5uf"
     },
     {
-      "text": "Ashamed",
+      "type": "text",
+      "name": "",
+      "description": "Ashamed",
       "range": [
         53,
         54
       ],
       "_id": "36FfauhmOd2XsiX8",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.36FfauhmOd2XsiX8"
     },
     {
-      "text": "Charming",
+      "type": "text",
+      "name": "",
+      "description": "Charming",
       "range": [
         55,
         56
       ],
       "_id": "nrXlSWE7HM5An9NT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.nrXlSWE7HM5An9NT"
     },
     {
-      "text": "Incoherent",
+      "type": "text",
+      "name": "",
+      "description": "Incoherent",
       "range": [
         57,
         58
       ],
       "_id": "rpzFrf2Rh4vhnKdf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.rpzFrf2Rh4vhnKdf"
     },
     {
-      "text": "Noisy/Interrupts",
+      "type": "text",
+      "name": "",
+      "description": "Noisy/Interrupts",
       "range": [
         59,
         60
       ],
       "_id": "2legDBM69MmLtHff",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.2legDBM69MmLtHff"
     },
     {
-      "text": "1000 Yard Stare",
+      "type": "text",
+      "name": "",
+      "description": "1000 Yard Stare",
       "range": [
         61,
         62
       ],
       "_id": "E9TO0CQicNT1K7uM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.E9TO0CQicNT1K7uM"
     },
     {
-      "text": "Ambitious",
+      "type": "text",
+      "name": "",
+      "description": "Ambitious",
       "range": [
         63,
         64
       ],
       "_id": "wwwh2wweCDD5iWBM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.wwwh2wweCDD5iWBM"
     },
     {
-      "text": "Calm",
+      "type": "text",
+      "name": "",
+      "description": "Calm",
       "range": [
         65,
         66
       ],
       "_id": "zBDnol0DDymfOUzJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.zBDnol0DDymfOUzJ"
     },
     {
-      "text": "Arrogant",
+      "type": "text",
+      "name": "",
+      "description": "Arrogant",
       "range": [
         67,
         68
       ],
       "_id": "p5X48eyzBUIXT5Yx",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.p5X48eyzBUIXT5Yx"
     },
     {
-      "text": "Grumpy",
+      "type": "text",
+      "name": "",
+      "description": "Grumpy",
       "range": [
         69,
         70
       ],
       "_id": "Ufzjn4Zh46dWLThQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.Ufzjn4Zh46dWLThQ"
     },
     {
-      "text": "Law Abiding",
+      "type": "text",
+      "name": "",
+      "description": "Law Abiding",
       "range": [
         71,
         72
       ],
       "_id": "GHuC77g4ARZNf6t3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.GHuC77g4ARZNf6t3"
     },
     {
-      "text": "Depressive",
+      "type": "text",
+      "name": "",
+      "description": "Depressive",
       "range": [
         73,
         74
       ],
       "_id": "sii4MCNeYVb68rNj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.sii4MCNeYVb68rNj"
     },
     {
-      "text": "Sensible",
+      "type": "text",
+      "name": "",
+      "description": "Sensible",
       "range": [
         75,
         76
       ],
       "_id": "wbnd6WaQsavcAQmZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.wbnd6WaQsavcAQmZ"
     },
     {
-      "text": "Greedy",
+      "type": "text",
+      "name": "",
+      "description": "Greedy",
       "range": [
         77,
         78
       ],
       "_id": "W66L4Ps6zFLu0XHE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.W66L4Ps6zFLu0XHE"
     },
     {
-      "text": "Respectful",
+      "type": "text",
+      "name": "",
+      "description": "Respectful",
       "range": [
         79,
         80
       ],
       "_id": "DTdXwbadHVFwl9Rs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.DTdXwbadHVFwl9Rs"
     },
     {
-      "text": "Volatile/Touchy",
+      "type": "text",
+      "name": "",
+      "description": "Volatile/Touchy",
       "range": [
         81,
         82
       ],
       "_id": "zpbEMZoDnhW5KA1T",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.zpbEMZoDnhW5KA1T"
     },
     {
-      "text": "Judgemental",
+      "type": "text",
+      "name": "",
+      "description": "Judgemental",
       "range": [
         83,
         84
       ],
       "_id": "wzaHbR7NHneE7fL5",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.wzaHbR7NHneE7fL5"
     },
     {
-      "text": "Vulgar/rude",
+      "type": "text",
+      "name": "",
+      "description": "Vulgar/rude",
       "range": [
         85,
         86
       ],
       "_id": "lieV22cxIWzg3Vre",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.lieV22cxIWzg3Vre"
     },
     {
-      "text": "Furtive",
+      "type": "text",
+      "name": "",
+      "description": "Furtive",
       "range": [
         87,
         88
       ],
       "_id": "FuoftOG3hIoaICB6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.FuoftOG3hIoaICB6"
     },
     {
-      "text": "Patronising",
+      "type": "text",
+      "name": "",
+      "description": "Patronising",
       "range": [
         89,
         90
       ],
       "_id": "47ka2XHFogKMtbkM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.47ka2XHFogKMtbkM"
     },
     {
-      "text": "Foolish/Stupid",
+      "type": "text",
+      "name": "",
+      "description": "Foolish/Stupid",
       "range": [
         91,
         92
       ],
       "_id": "b8NyL06x5n70uAbp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.b8NyL06x5n70uAbp"
     },
     {
-      "text": "Grateful",
+      "type": "text",
+      "name": "",
+      "description": "Grateful",
       "range": [
         93,
         94
       ],
       "_id": "UCwNgXJX3dKgFj22",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.UCwNgXJX3dKgFj22"
     },
     {
-      "text": "Lonely",
+      "type": "text",
+      "name": "",
+      "description": "Lonely",
       "range": [
         95,
         96
       ],
       "_id": "Z4gT8qAC2fVkoVsa",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.Z4gT8qAC2fVkoVsa"
     },
     {
-      "text": "Tuneful/Musical",
+      "type": "text",
+      "name": "",
+      "description": "Tuneful/Musical",
       "range": [
         97,
         98
       ],
       "_id": "irABdUyC7dxDehro",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!88FkIZSEL1jN3fub.irABdUyC7dxDehro"
     },
     {
-      "text": "Naive",
+      "type": "text",
+      "name": "",
+      "description": "Naive",
       "range": [
         99,
         100
       ],
       "_id": "2oQxH6TYzQR6FHoZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

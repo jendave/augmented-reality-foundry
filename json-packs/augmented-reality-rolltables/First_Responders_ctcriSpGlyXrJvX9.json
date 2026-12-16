@@ -3,42 +3,42 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Plainclothes Detectives - Clearly marked POLICE vests, flashing their ID badges",
+      "type": "text",
+      "name": "",
+      "description": "Plainclothes Detectives - Clearly marked POLICE vests, flashing their ID badges",
       "range": [
         1,
         2
       ],
       "_id": "5iX4Twt217CQOjvN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!ctcriSpGlyXrJvX9.5iX4Twt217CQOjvN"
     },
     {
-      "text": "Uniformed Officers - Basic cops (if odd rolled: they're wearing riot gear)",
+      "type": "text",
+      "name": "",
+      "description": "Uniformed Officers - Basic cops (if odd rolled: they're wearing riot gear)",
       "range": [
         3,
         8
       ],
       "_id": "RsDNSeK6APiIgjwz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!ctcriSpGlyXrJvX9.RsDNSeK6APiIgjwz"
     },
     {
-      "text": "Tactical response unit - Special operations/SWAT team - milspec load out",
+      "type": "text",
+      "name": "",
+      "description": "Tactical response unit - Special operations/SWAT team - milspec load out",
       "range": [
         9,
         10
       ],
       "_id": "Qi3wvVl7mbqRUmkV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

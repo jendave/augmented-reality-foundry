@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Direction - Typographic Overlays - Crisp/Bright",
+      "type": "text",
+      "name": "",
+      "description": "Direction - Typographic Overlays - Crisp/Bright",
       "range": [
         1,
         1
       ],
       "_id": "AXBxXDaqMjfrBxZK",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.AXBxXDaqMjfrBxZK"
     },
     {
-      "text": "Logo Storm - Bright and Garish Glyphs - Animated 3-D",
+      "type": "text",
+      "name": "",
+      "description": "Logo Storm - Bright and Garish Glyphs - Animated 3-D",
       "range": [
         2,
         2
       ],
       "_id": "zKoKDTaUqTOLzkbT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.zKoKDTaUqTOLzkbT"
     },
     {
-      "text": "Assistant - Animated Persona - High resolution",
+      "type": "text",
+      "name": "",
+      "description": "Assistant - Animated Persona - High resolution",
       "range": [
         3,
         3
       ],
       "_id": "qpaxT7rHicJBYUqU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.qpaxT7rHicJBYUqU"
     },
     {
-      "text": "Blipvert - See That's Infotainment",
+      "type": "text",
+      "name": "",
+      "description": "Blipvert - See That's Infotainment",
       "range": [
         4,
         4
       ],
       "_id": "eHklwdSnRZIAnB9i",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.eHklwdSnRZIAnB9i"
     },
     {
-      "text": "Political - Emotive Imagery - Sophisticated",
+      "type": "text",
+      "name": "",
+      "description": "Political - Emotive Imagery - Sophisticated",
       "range": [
         5,
         5
       ],
       "_id": "8yd3bTUi68bp5Fb9",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.8yd3bTUi68bp5Fb9"
     },
     {
-      "text": "Promotion* - Rapid Motion/Distracting - Cheap/low resolution",
+      "type": "text",
+      "name": "",
+      "description": "Promotion* - Rapid Motion/Distracting - Cheap/low resolution",
       "range": [
         6,
         6
       ],
       "_id": "N8u5aSsjLHbzPFQg",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.N8u5aSsjLHbzPFQg"
     },
     {
-      "text": "Advice - Reassuring Infomemes - Clear, Yet Subtle",
+      "type": "text",
+      "name": "",
+      "description": "Advice - Reassuring Infomemes - Clear, Yet Subtle",
       "range": [
         7,
         7
       ],
       "_id": "IWGXFgM4VdsVIOmH",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.IWGXFgM4VdsVIOmH"
     },
     {
-      "text": "Menu System - Unobtrusive and Integrated - Technical/Sci-fi",
+      "type": "text",
+      "name": "",
+      "description": "Menu System - Unobtrusive and Integrated - Technical/Sci-fi",
       "range": [
         8,
         8
       ],
       "_id": "7XcqwXsfVqUvzQb8",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.7XcqwXsfVqUvzQb8"
     },
     {
-      "text": "Filter - Fantastical and Otherworldly - Surreal/Immersive/Arty",
+      "type": "text",
+      "name": "",
+      "description": "Filter - Fantastical and Otherworldly - Surreal/Immersive/Arty",
       "range": [
         9,
         9
       ],
       "_id": "J3f4Caa38hzVKR5l",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!LnPEyTcIEqMGaOYZ.J3f4Caa38hzVKR5l"
     },
     {
-      "text": "Prohibition - Bold/Dramatic/Authorative - Flat Vector Graphics",
+      "type": "text",
+      "name": "",
+      "description": "Prohibition - Bold/Dramatic/Authorative - Flat Vector Graphics",
       "range": [
         10,
         10
       ],
       "_id": "8ABoj6RZ18n0hkgB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

@@ -3,98 +3,98 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Approaching a suspect or suspects, or have just arrested a suspect or suspects",
+      "type": "text",
+      "name": "",
+      "description": "Approaching a suspect or suspects, or have just arrested a suspect or suspects",
       "range": [
         1,
         1
       ],
       "_id": "AJDiDrdN8cglLGdk",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.AJDiDrdN8cglLGdk"
     },
     {
-      "text": "Performing a street patrol, area or building search or conducting vehicle search",
+      "type": "text",
+      "name": "",
+      "description": "Performing a street patrol, area or building search or conducting vehicle search",
       "range": [
         2,
         3
       ],
       "_id": "qobaMAT1efyKVy5C",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.qobaMAT1efyKVy5C"
     },
     {
-      "text": "Conducting an operation - raid, stake out, goods seizure",
+      "type": "text",
+      "name": "",
+      "description": "Conducting an operation - raid, stake out, goods seizure",
       "range": [
         4,
         4
       ],
       "_id": "nyf2jxEZKRmTttp3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.nyf2jxEZKRmTttp3"
     },
     {
-      "text": "Dealing with an apparent hostage situation or a suspect device",
+      "type": "text",
+      "name": "",
+      "description": "Dealing with an apparent hostage situation or a suspect device",
       "range": [
         5,
         5
       ],
       "_id": "rmKJFkVmdZIoADzI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.rmKJFkVmdZIoADzI"
     },
     {
-      "text": "Stopping citizens for questioning or performing stop-and-search operation",
+      "type": "text",
+      "name": "",
+      "description": "Stopping citizens for questioning or performing stop-and-search operation",
       "range": [
         6,
         7
       ],
       "_id": "T3hvu3RlFB0JYr4N",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.T3hvu3RlFB0JYr4N"
     },
     {
-      "text": "In pursuit of suspect, either on foot or in vehicles",
+      "type": "text",
+      "name": "",
+      "description": "In pursuit of suspect, either on foot or in vehicles",
       "range": [
         8,
         9
       ],
       "_id": "y1YfYmH4IsuX1Zql",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!hXgc3qwgHNOGYAYF.y1YfYmH4IsuX1Zql"
     },
     {
-      "text": "Cordoning off the area (searching for suspect/securing a crime scene)",
+      "type": "text",
+      "name": "",
+      "description": "Cordoning off the area (searching for suspect/securing a crime scene)",
       "range": [
         10,
         10
       ],
       "_id": "aA71nTKdkowz77VB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

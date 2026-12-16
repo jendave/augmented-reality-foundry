@@ -3,42 +3,42 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "There are enough officers and support present to handle the current situation",
+      "type": "text",
+      "name": "",
+      "description": "There are enough officers and support present to handle the current situation",
       "range": [
         1,
         6
       ],
       "_id": "RMOEUDOLuzKAES2P",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!g8hRofgrpgRLOKrQ.RMOEUDOLuzKAES2P"
     },
     {
-      "text": "Looks like they've bitten off more than they can chew, requesting support",
+      "type": "text",
+      "name": "",
+      "description": "Looks like they've bitten off more than they can chew, requesting support",
       "range": [
         7,
         9
       ],
       "_id": "wYKGaVXCBT1oy4F7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
       "_key": "!tables.results!g8hRofgrpgRLOKrQ.wYKGaVXCBT1oy4F7"
     },
     {
-      "text": "The officers are way out of their depth, pinned down, need immediate back up",
+      "type": "text",
+      "name": "",
+      "description": "The officers are way out of their depth, pinned down, need immediate back up",
       "range": [
         10,
         10
       ],
       "_id": "lfmnNCZVg652GRHG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

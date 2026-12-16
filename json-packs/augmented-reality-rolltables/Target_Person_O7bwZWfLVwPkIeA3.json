@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Programmer",
+      "type": "text",
+      "name": "",
+      "description": "Programmer",
       "range": [
         1,
         2
       ],
       "_id": "bABah7ylCSu9iPkI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.bABah7ylCSu9iPkI"
     },
     {
-      "text": "Ex-Con",
+      "type": "text",
+      "name": "",
+      "description": "Ex-Con",
       "range": [
         3,
         4
       ],
       "_id": "kNeyhfjaErk0GA2y",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.kNeyhfjaErk0GA2y"
     },
     {
-      "text": "Priest",
+      "type": "text",
+      "name": "",
+      "description": "Priest",
       "range": [
         5,
         6
       ],
       "_id": "PCVTP2Pt3Z0cSGx3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.PCVTP2Pt3Z0cSGx3"
     },
     {
-      "text": "Cyborg",
+      "type": "text",
+      "name": "",
+      "description": "Cyborg",
       "range": [
         7,
         8
       ],
       "_id": "v9U2r04YVP14fPPd",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.v9U2r04YVP14fPPd"
     },
     {
-      "text": "Scientist",
+      "type": "text",
+      "name": "",
+      "description": "Scientist",
       "range": [
         9,
         10
       ],
       "_id": "i9gtjheeY2wPtHnJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.i9gtjheeY2wPtHnJ"
     },
     {
-      "text": "Bounty Hunter",
+      "type": "text",
+      "name": "",
+      "description": "Bounty Hunter",
       "range": [
         11,
         12
       ],
       "_id": "KMmaFR1UuJbBUPhs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.KMmaFR1UuJbBUPhs"
     },
     {
-      "text": "Tech Specialist",
+      "type": "text",
+      "name": "",
+      "description": "Tech Specialist",
       "range": [
         13,
         14
       ],
       "_id": "uJP8B3LryVDU0Jz6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.uJP8B3LryVDU0Jz6"
     },
     {
-      "text": "Soldier",
+      "type": "text",
+      "name": "",
+      "description": "Soldier",
       "range": [
         15,
         16
       ],
       "_id": "t4H5PAk7zSFyoJf9",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.t4H5PAk7zSFyoJf9"
     },
     {
-      "text": "Thief",
+      "type": "text",
+      "name": "",
+      "description": "Thief",
       "range": [
         17,
         18
       ],
       "_id": "Q4sAg1XGWGjGPZB3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.Q4sAg1XGWGjGPZB3"
     },
     {
-      "text": "Artist",
+      "type": "text",
+      "name": "",
+      "description": "Artist",
       "range": [
         19,
         20
       ],
       "_id": "4t1Wh07ho2799rlI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.4t1Wh07ho2799rlI"
     },
     {
-      "text": "Performer",
+      "type": "text",
+      "name": "",
+      "description": "Performer",
       "range": [
         21,
         22
       ],
       "_id": "xsnckM3me2bYx5Ac",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.xsnckM3me2bYx5Ac"
     },
     {
-      "text": "Media",
+      "type": "text",
+      "name": "",
+      "description": "Media",
       "range": [
         23,
         24
       ],
       "_id": "BHD1QVpauenso8QT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.BHD1QVpauenso8QT"
     },
     {
-      "text": "Designer",
+      "type": "text",
+      "name": "",
+      "description": "Designer",
       "range": [
         25,
         26
       ],
       "_id": "SES3lu57lTPCQhin",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.SES3lu57lTPCQhin"
     },
     {
-      "text": "Unemployed Person",
+      "type": "text",
+      "name": "",
+      "description": "Unemployed Person",
       "range": [
         27,
         28
       ],
       "_id": "iCCw2kU44DTIaQdl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.iCCw2kU44DTIaQdl"
     },
     {
-      "text": "Child",
+      "type": "text",
+      "name": "",
+      "description": "Child",
       "range": [
         29,
         30
       ],
       "_id": "ymKgtxUAXoG57i51",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.ymKgtxUAXoG57i51"
     },
     {
-      "text": "Driver",
+      "type": "text",
+      "name": "",
+      "description": "Driver",
       "range": [
         31,
         32
       ],
       "_id": "Z0m6i6mDw0CArhfL",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.Z0m6i6mDw0CArhfL"
     },
     {
-      "text": "Broker",
+      "type": "text",
+      "name": "",
+      "description": "Broker",
       "range": [
         33,
         34
       ],
       "_id": "2KpSWc1jh5fAuMQ5",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.2KpSWc1jh5fAuMQ5"
     },
     {
-      "text": "Fixer",
+      "type": "text",
+      "name": "",
+      "description": "Fixer",
       "range": [
         35,
         36
       ],
       "_id": "VOmWTQkOzUuAJLOZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.VOmWTQkOzUuAJLOZ"
     },
     {
-      "text": "Fanatic/Extremist",
+      "type": "text",
+      "name": "",
+      "description": "Fanatic/Extremist",
       "range": [
         37,
         38
       ],
       "_id": "0EAw9GOmsjlTosIb",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.0EAw9GOmsjlTosIb"
     },
     {
-      "text": "Courier",
+      "type": "text",
+      "name": "",
+      "description": "Courier",
       "range": [
         39,
         40
       ],
       "_id": "ZjdH6PfwNqHwr9Uz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.ZjdH6PfwNqHwr9Uz"
     },
     {
-      "text": "Smuggler",
+      "type": "text",
+      "name": "",
+      "description": "Smuggler",
       "range": [
         41,
         42
       ],
       "_id": "uBnikI3MCqhnaAPL",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.uBnikI3MCqhnaAPL"
     },
     {
-      "text": "Celebrity",
+      "type": "text",
+      "name": "",
+      "description": "Celebrity",
       "range": [
         43,
         44
       ],
       "_id": "EVOrXBBuV4rouekj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.EVOrXBBuV4rouekj"
     },
     {
-      "text": "Clone",
+      "type": "text",
+      "name": "",
+      "description": "Clone",
       "range": [
         45,
         46
       ],
       "_id": "PdzBrDpP3afVLm3M",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.PdzBrDpP3afVLm3M"
     },
     {
-      "text": "Cop",
+      "type": "text",
+      "name": "",
+      "description": "Cop",
       "range": [
         47,
         48
       ],
       "_id": "Wfz8clUf0JLkZPI9",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.Wfz8clUf0JLkZPI9"
     },
     {
-      "text": "Junkie",
+      "type": "text",
+      "name": "",
+      "description": "Junkie",
       "range": [
         49,
         50
       ],
       "_id": "hRbu3GkLqKAum7sJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.hRbu3GkLqKAum7sJ"
     },
     {
-      "text": "Prostitute",
+      "type": "text",
+      "name": "",
+      "description": "Prostitute",
       "range": [
         51,
         52
       ],
       "_id": "dGa7sPpCYjbrSgHs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.dGa7sPpCYjbrSgHs"
     },
     {
-      "text": "Intelligent Animal",
+      "type": "text",
+      "name": "",
+      "description": "Intelligent Animal",
       "range": [
         53,
         54
       ],
       "_id": "mS0rKSfT9KKvqEOB",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.mS0rKSfT9KKvqEOB"
     },
     {
-      "text": "Forger",
+      "type": "text",
+      "name": "",
+      "description": "Forger",
       "range": [
         55,
         56
       ],
       "_id": "6sUqCBHb6r1FElXr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.6sUqCBHb6r1FElXr"
     },
     {
-      "text": "Street Gang Member",
+      "type": "text",
+      "name": "",
+      "description": "Street Gang Member",
       "range": [
         57,
         58
       ],
       "_id": "MK4JDLs1hsWvXE3n",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.MK4JDLs1hsWvXE3n"
     },
     {
-      "text": "Thug",
+      "type": "text",
+      "name": "",
+      "description": "Thug",
       "range": [
         59,
         60
       ],
       "_id": "52xlnKVV0HjP4Ym6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.52xlnKVV0HjP4Ym6"
     },
     {
-      "text": "Synthetic",
+      "type": "text",
+      "name": "",
+      "description": "Synthetic",
       "range": [
         61,
         62
       ],
       "_id": "ggYVNgAiZ6OYmpul",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.ggYVNgAiZ6OYmpul"
     },
     {
-      "text": "Business Owner",
+      "type": "text",
+      "name": "",
+      "description": "Business Owner",
       "range": [
         63,
         64
       ],
       "_id": "jV9Kf6AzaQA7xajE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.jV9Kf6AzaQA7xajE"
     },
     {
-      "text": "Corporate Aristocrat",
+      "type": "text",
+      "name": "",
+      "description": "Corporate Aristocrat",
       "range": [
         65,
         66
       ],
       "_id": "ietgQHVU8OUKU5Zy",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.ietgQHVU8OUKU5Zy"
     },
     {
-      "text": "Agent",
+      "type": "text",
+      "name": "",
+      "description": "Agent",
       "range": [
         67,
         68
       ],
       "_id": "b8LNG6GVo5qrKWJM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.b8LNG6GVo5qrKWJM"
     },
     {
-      "text": "Mobster",
+      "type": "text",
+      "name": "",
+      "description": "Mobster",
       "range": [
         69,
         70
       ],
       "_id": "qc5daTtDkLKNni3y",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.qc5daTtDkLKNni3y"
     },
     {
-      "text": "Pimp",
+      "type": "text",
+      "name": "",
+      "description": "Pimp",
       "range": [
         71,
         72
       ],
       "_id": "T3yGZX7GAZPsyxof",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.T3yGZX7GAZPsyxof"
     },
     {
-      "text": "Hacker",
+      "type": "text",
+      "name": "",
+      "description": "Hacker",
       "range": [
         73,
         74
       ],
       "_id": "NTPTfAGdSUmWyqcs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.NTPTfAGdSUmWyqcs"
     },
     {
-      "text": "Solo or Mercenary",
+      "type": "text",
+      "name": "",
+      "description": "Solo or Mercenary",
       "range": [
         75,
         76
       ],
       "_id": "3EdG3K4Eum2Vgwdq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.3EdG3K4Eum2Vgwdq"
     },
     {
-      "text": "Concubine",
+      "type": "text",
+      "name": "",
+      "description": "Concubine",
       "range": [
         77,
         78
       ],
       "_id": "aNbO3rFRTs7qxv5P",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.aNbO3rFRTs7qxv5P"
     },
     {
-      "text": "Artificial Intelligence",
+      "type": "text",
+      "name": "",
+      "description": "Artificial Intelligence",
       "range": [
         79,
         80
       ],
       "_id": "YF66qxkQr5VHYC6u",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.YF66qxkQr5VHYC6u"
     },
     {
-      "text": "Homeless Person",
+      "type": "text",
+      "name": "",
+      "description": "Homeless Person",
       "range": [
         81,
         82
       ],
       "_id": "Hnd0syj2aZRUzI34",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.Hnd0syj2aZRUzI34"
     },
     {
-      "text": "Nomad",
+      "type": "text",
+      "name": "",
+      "description": "Nomad",
       "range": [
         83,
         84
       ],
       "_id": "F6ULcat1nb5HzRmp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.F6ULcat1nb5HzRmp"
     },
     {
-      "text": "Revolutionary",
+      "type": "text",
+      "name": "",
+      "description": "Revolutionary",
       "range": [
         85,
         86
       ],
       "_id": "nFYXCgjGvHc2Bhc2",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.nFYXCgjGvHc2Bhc2"
     },
     {
-      "text": "Doctor",
+      "type": "text",
+      "name": "",
+      "description": "Doctor",
       "range": [
         87,
         88
       ],
       "_id": "tjHNkAHGsNXZ0CMG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.tjHNkAHGsNXZ0CMG"
     },
     {
-      "text": "Syndicate Boss",
+      "type": "text",
+      "name": "",
+      "description": "Syndicate Boss",
       "range": [
         89,
         90
       ],
       "_id": "w7zPeDNZMuUDEFth",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.w7zPeDNZMuUDEFth"
     },
     {
-      "text": "Psychiatrist",
+      "type": "text",
+      "name": "",
+      "description": "Psychiatrist",
       "range": [
         91,
         92
       ],
       "_id": "b9HO9TusG9yIsIBf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.b9HO9TusG9yIsIBf"
     },
     {
-      "text": "Scavenger",
+      "type": "text",
+      "name": "",
+      "description": "Scavenger",
       "range": [
         93,
         94
       ],
       "_id": "aIcHAeBGcda1Q8WA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.aIcHAeBGcda1Q8WA"
     },
     {
-      "text": "Drug Dealer",
+      "type": "text",
+      "name": "",
+      "description": "Drug Dealer",
       "range": [
         95,
         96
       ],
       "_id": "2wwzt2viGr1bWzSh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.2wwzt2viGr1bWzSh"
     },
     {
-      "text": "Image Consultant",
+      "type": "text",
+      "name": "",
+      "description": "Image Consultant",
       "range": [
         97,
         98
       ],
       "_id": "1yOwWikZmAUuxhnq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!O7bwZWfLVwPkIeA3.1yOwWikZmAUuxhnq"
     },
     {
-      "text": "People Trafficker",
+      "type": "text",
+      "name": "",
+      "description": "People Trafficker",
       "range": [
         99,
         100
       ],
       "_id": "tdntIbx0RxblZtZm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

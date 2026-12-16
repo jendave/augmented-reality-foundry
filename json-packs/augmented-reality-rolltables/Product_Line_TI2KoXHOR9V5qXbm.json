@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Cyber/Bio/Nanoware",
+      "type": "text",
+      "name": "",
+      "description": "Cyber/Bio/Nanoware",
       "range": [
         1,
         1
       ],
       "_id": "JDu7OOGQ1FFe9LTJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.JDu7OOGQ1FFe9LTJ"
     },
     {
-      "text": "Car/Motorcycle/AV",
+      "type": "text",
+      "name": "",
+      "description": "Car/Motorcycle/AV",
       "range": [
         2,
         2
       ],
       "_id": "X7PPRBHbjSBaw2zL",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.X7PPRBHbjSBaw2zL"
     },
     {
-      "text": "Foodstuff/Drink",
+      "type": "text",
+      "name": "",
+      "description": "Foodstuff/Drink",
       "range": [
         3,
         3
       ],
       "_id": "nl8N8GjExE8frfxh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.nl8N8GjExE8frfxh"
     },
     {
-      "text": "Clothing/Lifestyle",
+      "type": "text",
+      "name": "",
+      "description": "Clothing/Lifestyle",
       "range": [
         4,
         4
       ],
       "_id": "7fG1RWZiLBGK7yfG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.7fG1RWZiLBGK7yfG"
     },
     {
-      "text": "Personal Service",
+      "type": "text",
+      "name": "",
+      "description": "Personal Service",
       "range": [
         5,
         5
       ],
       "_id": "hLvW4QKLnKE6FvBU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.hLvW4QKLnKE6FvBU"
     },
     {
-      "text": "Computing/Comms",
+      "type": "text",
+      "name": "",
+      "description": "Computing/Comms",
       "range": [
         6,
         6
       ],
       "_id": "MxAtUDT2fz3q0hAH",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.MxAtUDT2fz3q0hAH"
     },
     {
-      "text": "Personal Defense",
+      "type": "text",
+      "name": "",
+      "description": "Personal Defense",
       "range": [
         7,
         7
       ],
       "_id": "6uGV6d8jnpA3h9sE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.6uGV6d8jnpA3h9sE"
     },
     {
-      "text": "Pharmaceuticals",
+      "type": "text",
+      "name": "",
+      "description": "Pharmaceuticals",
       "range": [
         8,
         8
       ],
       "_id": "yxC5eRjjyVHHV7Nl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.yxC5eRjjyVHHV7Nl"
     },
     {
-      "text": "Cosmetics/Scent",
+      "type": "text",
+      "name": "",
+      "description": "Cosmetics/Scent",
       "range": [
         9,
         9
       ],
       "_id": "sldpAfxspH63lRIe",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!TI2KoXHOR9V5qXbm.sldpAfxspH63lRIe"
     },
     {
-      "text": "Travel/Vacation",
+      "type": "text",
+      "name": "",
+      "description": "Travel/Vacation",
       "range": [
         10,
         10
       ],
       "_id": "PGbjnIiQQLk27Q2p",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

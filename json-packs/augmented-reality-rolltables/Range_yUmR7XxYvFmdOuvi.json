@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Phoenix",
+      "type": "text",
+      "name": "",
+      "description": "Phoenix",
       "range": [
         1,
         1
       ],
       "_id": "Q3VISyxWEID3ZWtE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.Q3VISyxWEID3ZWtE"
     },
     {
-      "text": "Omni",
+      "type": "text",
+      "name": "",
+      "description": "Omni",
       "range": [
         2,
         2
       ],
       "_id": "CB99uKBFE6kfLj4S",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.CB99uKBFE6kfLj4S"
     },
     {
-      "text": "AEX",
+      "type": "text",
+      "name": "",
+      "description": "AEX",
       "range": [
         3,
         3
       ],
       "_id": "Psr24JRmECkuweQr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.Psr24JRmECkuweQr"
     },
     {
-      "text": "Luxuria",
+      "type": "text",
+      "name": "",
+      "description": "Luxuria",
       "range": [
         4,
         4
       ],
       "_id": "Wf09CadvIPJegwyP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.Wf09CadvIPJegwyP"
     },
     {
-      "text": "Solaris",
+      "type": "text",
+      "name": "",
+      "description": "Solaris",
       "range": [
         5,
         5
       ],
       "_id": "SqD4x8CwTXmyOGmM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.SqD4x8CwTXmyOGmM"
     },
     {
-      "text": "Rapide",
+      "type": "text",
+      "name": "",
+      "description": "Rapide",
       "range": [
         6,
         6
       ],
       "_id": "Ww8NceWi8BQCsx8h",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.Ww8NceWi8BQCsx8h"
     },
     {
-      "text": "Hydra",
+      "type": "text",
+      "name": "",
+      "description": "Hydra",
       "range": [
         7,
         7
       ],
       "_id": "2Zx4lQUwODy0wLqq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.2Zx4lQUwODy0wLqq"
     },
     {
-      "text": "Eco+",
+      "type": "text",
+      "name": "",
+      "description": "Eco+",
       "range": [
         8,
         8
       ],
       "_id": "dMhrsusCwLCr6YUV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.dMhrsusCwLCr6YUV"
     },
     {
-      "text": "Nexus",
+      "type": "text",
+      "name": "",
+      "description": "Nexus",
       "range": [
         9,
         9
       ],
       "_id": "dtHuZPqaCKz6Qcyq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!yUmR7XxYvFmdOuvi.dtHuZPqaCKz6Qcyq"
     },
     {
-      "text": "Platina",
+      "type": "text",
+      "name": "",
+      "description": "Platina",
       "range": [
         10,
         10
       ],
       "_id": "eRiFWE40dEO6DxFp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

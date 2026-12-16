@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Within the Same Group",
+      "type": "text",
+      "name": "",
+      "description": "Within the Same Group",
       "range": [
         1,
         5
       ],
       "_id": "qEIALONw09su2ivR",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!QKQbV5ziOv97cXg9.qEIALONw09su2ivR"
     },
     {
-      "text": "Different Group",
+      "type": "text",
+      "name": "",
+      "description": "Different Group",
       "range": [
         6,
         10
       ],
       "_id": "TUQYQsQK0KfgXfit",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

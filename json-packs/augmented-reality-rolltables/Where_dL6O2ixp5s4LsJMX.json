@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Back/Shoulders",
+      "type": "text",
+      "name": "",
+      "description": "Back/Shoulders",
       "range": [
         1,
         1
       ],
       "_id": "IceXeFeleAItMUdt",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.IceXeFeleAItMUdt"
     },
     {
-      "text": "Bicep/Forearm",
+      "type": "text",
+      "name": "",
+      "description": "Bicep/Forearm",
       "range": [
         2,
         2
       ],
       "_id": "H4EV9tPaBILrnDRQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.H4EV9tPaBILrnDRQ"
     },
     {
-      "text": "Hip/Groin",
+      "type": "text",
+      "name": "",
+      "description": "Hip/Groin",
       "range": [
         3,
         3
       ],
       "_id": "QfgFNVSbANo46Gct",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.QfgFNVSbANo46Gct"
     },
     {
-      "text": "Face/Scalp",
+      "type": "text",
+      "name": "",
+      "description": "Face/Scalp",
       "range": [
         4,
         4
       ],
       "_id": "7mer8pg6cMz4zvP4",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.7mer8pg6cMz4zvP4"
     },
     {
-      "text": "Stomach",
+      "type": "text",
+      "name": "",
+      "description": "Stomach",
       "range": [
         5,
         5
       ],
       "_id": "D7vkwlLLNU1CNx1i",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.D7vkwlLLNU1CNx1i"
     },
     {
-      "text": "Lower leg/Calf",
+      "type": "text",
+      "name": "",
+      "description": "Lower leg/Calf",
       "range": [
         6,
         6
       ],
       "_id": "pSmTydw3KFcNrJP1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.pSmTydw3KFcNrJP1"
     },
     {
-      "text": "Thigh",
+      "type": "text",
+      "name": "",
+      "description": "Thigh",
       "range": [
         7,
         7
       ],
       "_id": "EfZg4im1F3ioz5uc",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.EfZg4im1F3ioz5uc"
     },
     {
-      "text": "Ribs/Chest",
+      "type": "text",
+      "name": "",
+      "description": "Ribs/Chest",
       "range": [
         8,
         8
       ],
       "_id": "mTS1JJkyDQFm2ypn",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.mTS1JJkyDQFm2ypn"
     },
     {
-      "text": "Neck/Collar Bone",
+      "type": "text",
+      "name": "",
+      "description": "Neck/Collar Bone",
       "range": [
         9,
         9
       ],
       "_id": "URUeK79j7mHfulnr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!dL6O2ixp5s4LsJMX.URUeK79j7mHfulnr"
     },
     {
-      "text": "Buttock(s)",
+      "type": "text",
+      "name": "",
+      "description": "Buttock(s)",
       "range": [
         10,
         10
       ],
       "_id": "P3wty9YpXk2OcGIF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

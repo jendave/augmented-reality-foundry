@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Banking",
+      "type": "text",
+      "name": "",
+      "description": "Banking",
       "range": [
         1,
         1
       ],
       "_id": "AseUifpWa0rXFA3h",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.AseUifpWa0rXFA3h"
     },
     {
-      "text": "Descending",
+      "type": "text",
+      "name": "",
+      "description": "Descending",
       "range": [
         2,
         2
       ],
       "_id": "md9QKHXO1fV3Bhb2",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.md9QKHXO1fV3Bhb2"
     },
     {
-      "text": "Ascending",
+      "type": "text",
+      "name": "",
+      "description": "Ascending",
       "range": [
         3,
         3
       ],
       "_id": "GaNOpctDQD14kSNu",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.GaNOpctDQD14kSNu"
     },
     {
-      "text": "Hovering",
+      "type": "text",
+      "name": "",
+      "description": "Hovering",
       "range": [
         4,
         4
       ],
       "_id": "5OXAqOcybMvTZqRv",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.5OXAqOcybMvTZqRv"
     },
     {
-      "text": "Circling",
+      "type": "text",
+      "name": "",
+      "description": "Circling",
       "range": [
         5,
         5
       ],
       "_id": "GlGNZyGdfP7S8trs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.GlGNZyGdfP7S8trs"
     },
     {
-      "text": "Speeding or In Pursuit (Roll Again)",
+      "type": "text",
+      "name": "",
+      "description": "Speeding or In Pursuit (Roll Again)",
       "range": [
         6,
         6
       ],
       "_id": "3VKAI8igBvLM4rhY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.3VKAI8igBvLM4rhY"
     },
     {
-      "text": "Cruising",
+      "type": "text",
+      "name": "",
+      "description": "Cruising",
       "range": [
         7,
         7
       ],
       "_id": "5r2YnPkJSXbvrxOp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.5r2YnPkJSXbvrxOp"
     },
     {
-      "text": "Weaving",
+      "type": "text",
+      "name": "",
+      "description": "Weaving",
       "range": [
         8,
         8
       ],
       "_id": "Wg72Zc1C4JkGCtep",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.Wg72Zc1C4JkGCtep"
     },
     {
-      "text": "Overtaking",
+      "type": "text",
+      "name": "",
+      "description": "Overtaking",
       "range": [
         9,
         9
       ],
       "_id": "KqrCG5qtYAi3tWqN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!SEpA8L5X4TBrklN7.KqrCG5qtYAi3tWqN"
     },
     {
-      "text": "Clipping (Roll Again For what is hit)",
+      "type": "text",
+      "name": "",
+      "description": "Clipping (Roll Again For what is hit)",
       "range": [
         10,
         10
       ],
       "_id": "CJECdgSktv5e5GLS",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

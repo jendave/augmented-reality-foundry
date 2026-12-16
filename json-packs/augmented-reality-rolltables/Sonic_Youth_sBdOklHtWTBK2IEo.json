@@ -3,14 +3,14 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Black Ambient",
+      "type": "text",
+      "name": "",
+      "description": "Black Ambient",
       "range": [
         1,
         1
       ],
       "_id": "NKqUt2CsU9vkgKhy",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.NKqUt2CsU9vkgKhy"
     },
     {
-      "text": "Photonic Wave",
+      "type": "text",
+      "name": "",
+      "description": "Photonic Wave",
       "range": [
         2,
         2
       ],
       "_id": "KjzHarMKkml97gDY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.KjzHarMKkml97gDY"
     },
     {
-      "text": "Xhosa Trance",
+      "type": "text",
+      "name": "",
+      "description": "Xhosa Trance",
       "range": [
         3,
         3
       ],
       "_id": "zfoRse4PYqYjAqFg",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.zfoRse4PYqYjAqFg"
     },
     {
-      "text": "Industrial Grind house",
+      "type": "text",
+      "name": "",
+      "description": "Industrial Grind house",
       "range": [
         4,
         4
       ],
       "_id": "R1u8DkDAwfQDali7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.R1u8DkDAwfQDali7"
     },
     {
-      "text": "Eurozeit Groove",
+      "type": "text",
+      "name": "",
+      "description": "Eurozeit Groove",
       "range": [
         5,
         5
       ],
       "_id": "RdLy5ukFh8EWQOOF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.RdLy5ukFh8EWQOOF"
     },
     {
-      "text": "Chip hop",
+      "type": "text",
+      "name": "",
+      "description": "Chip hop",
       "range": [
         6,
         6
       ],
       "_id": "Gzv2aQeIO5E2shpM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.Gzv2aQeIO5E2shpM"
     },
     {
-      "text": "Glitchcore",
+      "type": "text",
+      "name": "",
+      "description": "Glitchcore",
       "range": [
         7,
         7
       ],
       "_id": "FcvYZeGWXaXDz27A",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.FcvYZeGWXaXDz27A"
     },
     {
-      "text": "Machine-Soul Dub",
+      "type": "text",
+      "name": "",
+      "description": "Machine-Soul Dub",
       "range": [
         8,
         8
       ],
       "_id": "WtINzrPfRpuuE529",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.WtINzrPfRpuuE529"
     },
     {
-      "text": "Toxic Ska",
+      "type": "text",
+      "name": "",
+      "description": "Toxic Ska",
       "range": [
         9,
         9
       ],
       "_id": "xOAJiaN4Ys7Tofrw",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!sBdOklHtWTBK2IEo.xOAJiaN4Ys7Tofrw"
     },
     {
-      "text": "Anthemic NeoPunk",
+      "type": "text",
+      "name": "",
+      "description": "Anthemic NeoPunk",
       "range": [
         10,
         10
       ],
       "_id": "zu0qLr9VeRZF0uwN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

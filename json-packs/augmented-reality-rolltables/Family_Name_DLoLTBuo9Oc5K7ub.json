@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Moretta",
+      "type": "text",
+      "name": "",
+      "description": "Moretta",
       "range": [
         1,
         2
       ],
       "_id": "085ahrqLdWbu4uVi",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.085ahrqLdWbu4uVi"
     },
     {
-      "text": "Moretta",
+      "type": "text",
+      "name": "",
+      "description": "Moretta",
       "range": [
         3,
         4
       ],
       "_id": "UK2ZuoLlsO1XyOTl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.UK2ZuoLlsO1XyOTl"
     },
     {
-      "text": "Komarov",
+      "type": "text",
+      "name": "",
+      "description": "Komarov",
       "range": [
         5,
         6
       ],
       "_id": "Pmg49CSdwc7AU4IF",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.Pmg49CSdwc7AU4IF"
     },
     {
-      "text": "Komarov",
+      "type": "text",
+      "name": "",
+      "description": "Komarov",
       "range": [
         7,
         8
       ],
       "_id": "h4kZX9pF053uN94Q",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.h4kZX9pF053uN94Q"
     },
     {
-      "text": "Nwokolo",
+      "type": "text",
+      "name": "",
+      "description": "Nwokolo",
       "range": [
         9,
         10
       ],
       "_id": "slNfL1qAdhuxAqDX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.slNfL1qAdhuxAqDX"
     },
     {
-      "text": "Young",
+      "type": "text",
+      "name": "",
+      "description": "Young",
       "range": [
         11,
         12
       ],
       "_id": "aZ6DZl2eNAQmVrAq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.aZ6DZl2eNAQmVrAq"
     },
     {
-      "text": "Taylor-Lloyd",
+      "type": "text",
+      "name": "",
+      "description": "Taylor-Lloyd",
       "range": [
         13,
         14
       ],
       "_id": "oNBg7Vux2kVNdi8l",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.oNBg7Vux2kVNdi8l"
     },
     {
-      "text": "Huang",
+      "type": "text",
+      "name": "",
+      "description": "Huang",
       "range": [
         15,
         16
       ],
       "_id": "hsouAUihhTMv65Uo",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.hsouAUihhTMv65Uo"
     },
     {
-      "text": "Preston",
+      "type": "text",
+      "name": "",
+      "description": "Preston",
       "range": [
         17,
         18
       ],
       "_id": "9gAuZy3XVNBCDHm4",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.9gAuZy3XVNBCDHm4"
     },
     {
-      "text": "Malhotra",
+      "type": "text",
+      "name": "",
+      "description": "Malhotra",
       "range": [
         19,
         20
       ],
       "_id": "HgexOtH4YFxWS26e",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.HgexOtH4YFxWS26e"
     },
     {
-      "text": "Ashworth",
+      "type": "text",
+      "name": "",
+      "description": "Ashworth",
       "range": [
         21,
         22
       ],
       "_id": "Kwth5T3AWBj63DVY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.Kwth5T3AWBj63DVY"
     },
     {
-      "text": "Ashworth",
+      "type": "text",
+      "name": "",
+      "description": "Ashworth",
       "range": [
         23,
         24
       ],
       "_id": "ZolIjL7UbD5rMV1I",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.ZolIjL7UbD5rMV1I"
     },
     {
-      "text": "Kaufman",
+      "type": "text",
+      "name": "",
+      "description": "Kaufman",
       "range": [
         25,
         26
       ],
       "_id": "aSK01hzFLCra9s3T",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.aSK01hzFLCra9s3T"
     },
     {
-      "text": "Hamilton",
+      "type": "text",
+      "name": "",
+      "description": "Hamilton",
       "range": [
         27,
         28
       ],
       "_id": "Ci3IbP0cQ68hDiLe",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.Ci3IbP0cQ68hDiLe"
     },
     {
-      "text": "Hamilton",
+      "type": "text",
+      "name": "",
+      "description": "Hamilton",
       "range": [
         29,
         30
       ],
       "_id": "NrieS3I52c0k79CC",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.NrieS3I52c0k79CC"
     },
     {
-      "text": "Arellano",
+      "type": "text",
+      "name": "",
+      "description": "Arellano",
       "range": [
         31,
         32
       ],
       "_id": "AGdV9DKQSSf2YFMj",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.AGdV9DKQSSf2YFMj"
     },
     {
-      "text": "Moore",
+      "type": "text",
+      "name": "",
+      "description": "Moore",
       "range": [
         33,
         34
       ],
       "_id": "S69dIH7b28XzzXJZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.S69dIH7b28XzzXJZ"
     },
     {
-      "text": "Nakamura",
+      "type": "text",
+      "name": "",
+      "description": "Nakamura",
       "range": [
         35,
         36
       ],
       "_id": "UMpDl1RX4RReH5BW",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.UMpDl1RX4RReH5BW"
     },
     {
-      "text": "Rochford",
+      "type": "text",
+      "name": "",
+      "description": "Rochford",
       "range": [
         37,
         38
       ],
       "_id": "egvTGE64s1Ow1lnK",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.egvTGE64s1Ow1lnK"
     },
     {
-      "text": "Norton",
+      "type": "text",
+      "name": "",
+      "description": "Norton",
       "range": [
         39,
         40
       ],
       "_id": "OUHsYEt2TX1thnRX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.OUHsYEt2TX1thnRX"
     },
     {
-      "text": "Cordova",
+      "type": "text",
+      "name": "",
+      "description": "Cordova",
       "range": [
         41,
         42
       ],
       "_id": "JSizsCuvrvfUBuPi",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.JSizsCuvrvfUBuPi"
     },
     {
-      "text": "Constantine",
+      "type": "text",
+      "name": "",
+      "description": "Constantine",
       "range": [
         43,
         44
       ],
       "_id": "Xd3lHZ8p9p97GkIL",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.Xd3lHZ8p9p97GkIL"
     },
     {
-      "text": "Constantine",
+      "type": "text",
+      "name": "",
+      "description": "Constantine",
       "range": [
         45,
         46
       ],
       "_id": "WlUvN0ELImqU9J82",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.WlUvN0ELImqU9J82"
     },
     {
-      "text": "Mcalister",
+      "type": "text",
+      "name": "",
+      "description": "Mcalister",
       "range": [
         47,
         48
       ],
       "_id": "O6RLdw0iPvvFzxew",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.O6RLdw0iPvvFzxew"
     },
     {
-      "text": "Mcalister",
+      "type": "text",
+      "name": "",
+      "description": "Mcalister",
       "range": [
         49,
         50
       ],
       "_id": "qkHxaVECLnG8uxpX",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.qkHxaVECLnG8uxpX"
     },
     {
-      "text": "Dubois",
+      "type": "text",
+      "name": "",
+      "description": "Dubois",
       "range": [
         51,
         52
       ],
       "_id": "Uml0M5xA7SIqowo8",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.Uml0M5xA7SIqowo8"
     },
     {
-      "text": "Dubois",
+      "type": "text",
+      "name": "",
+      "description": "Dubois",
       "range": [
         53,
         54
       ],
       "_id": "xXDxNytPQt5kFuuq",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.xXDxNytPQt5kFuuq"
     },
     {
-      "text": "Muller",
+      "type": "text",
+      "name": "",
+      "description": "Muller",
       "range": [
         55,
         56
       ],
       "_id": "KhVumY2P1MaBsUSp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.KhVumY2P1MaBsUSp"
     },
     {
-      "text": "Muller",
+      "type": "text",
+      "name": "",
+      "description": "Muller",
       "range": [
         57,
         58
       ],
       "_id": "WniVs5d333GOncbW",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.WniVs5d333GOncbW"
     },
     {
-      "text": "Song",
+      "type": "text",
+      "name": "",
+      "description": "Song",
       "range": [
         59,
         60
       ],
       "_id": "6C471SdQRCv73NOM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.6C471SdQRCv73NOM"
     },
     {
-      "text": "Rasheed",
+      "type": "text",
+      "name": "",
+      "description": "Rasheed",
       "range": [
         61,
         62
       ],
       "_id": "v24yJaUn7X2oWdrg",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.v24yJaUn7X2oWdrg"
     },
     {
-      "text": "Weigel (Ret'd.)",
+      "type": "text",
+      "name": "",
+      "description": "Weigel (Ret'd.)",
       "range": [
         63,
         64
       ],
       "_id": "2ND1OuO92cwzyGvV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.2ND1OuO92cwzyGvV"
     },
     {
-      "text": "Giovanni",
+      "type": "text",
+      "name": "",
+      "description": "Giovanni",
       "range": [
         65,
         66
       ],
       "_id": "nLSx3sJve1SWLdRE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.nLSx3sJve1SWLdRE"
     },
     {
-      "text": "Cook",
+      "type": "text",
+      "name": "",
+      "description": "Cook",
       "range": [
         67,
         68
       ],
       "_id": "SsdGg65bISrMZYcC",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.SsdGg65bISrMZYcC"
     },
     {
-      "text": "Di Stefano",
+      "type": "text",
+      "name": "",
+      "description": "Di Stefano",
       "range": [
         69,
         70
       ],
       "_id": "DHWPftzRX0hOHHz1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.DHWPftzRX0hOHHz1"
     },
     {
-      "text": "Di Stefano",
+      "type": "text",
+      "name": "",
+      "description": "Di Stefano",
       "range": [
         71,
         72
       ],
       "_id": "CtAWdMmyFnuC7Ip0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.CtAWdMmyFnuC7Ip0"
     },
     {
-      "text": "Jacquet",
+      "type": "text",
+      "name": "",
+      "description": "Jacquet",
       "range": [
         73,
         74
       ],
       "_id": "LTvdFeDquWVs9tdU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.LTvdFeDquWVs9tdU"
     },
     {
-      "text": "Jacquet",
+      "type": "text",
+      "name": "",
+      "description": "Jacquet",
       "range": [
         75,
         76
       ],
       "_id": "PvlOLkYANPEpvfq3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.PvlOLkYANPEpvfq3"
     },
     {
-      "text": "Bachman",
+      "type": "text",
+      "name": "",
+      "description": "Bachman",
       "range": [
         77,
         78
       ],
       "_id": "CobUUg2aNGpFPXzm",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.CobUUg2aNGpFPXzm"
     },
     {
-      "text": "Bachman",
+      "type": "text",
+      "name": "",
+      "description": "Bachman",
       "range": [
         79,
         80
       ],
       "_id": "303Kjx1xYT7e9XIw",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.303Kjx1xYT7e9XIw"
     },
     {
-      "text": "Gaskell",
+      "type": "text",
+      "name": "",
+      "description": "Gaskell",
       "range": [
         81,
         82
       ],
       "_id": "IyzzKzR0PiO42JmQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.IyzzKzR0PiO42JmQ"
     },
     {
-      "text": "Davis",
+      "type": "text",
+      "name": "",
+      "description": "Davis",
       "range": [
         83,
         84
       ],
       "_id": "itFTY2KYYemxaocZ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.itFTY2KYYemxaocZ"
     },
     {
-      "text": "Clark",
+      "type": "text",
+      "name": "",
+      "description": "Clark",
       "range": [
         85,
         86
       ],
       "_id": "DeD0f262y3rSB6V1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.DeD0f262y3rSB6V1"
     },
     {
-      "text": "Clark",
+      "type": "text",
+      "name": "",
+      "description": "Clark",
       "range": [
         87,
         88
       ],
       "_id": "ugOXqg91yFWmQfCe",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.ugOXqg91yFWmQfCe"
     },
     {
-      "text": "Granger",
+      "type": "text",
+      "name": "",
+      "description": "Granger",
       "range": [
         89,
         90
       ],
       "_id": "tSo2ZYYyyn88mTJh",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.tSo2ZYYyyn88mTJh"
     },
     {
-      "text": "Granger",
+      "type": "text",
+      "name": "",
+      "description": "Granger",
       "range": [
         91,
         92
       ],
       "_id": "pLKa0fwkqaELQIsK",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.pLKa0fwkqaELQIsK"
     },
     {
-      "text": "Shepperton",
+      "type": "text",
+      "name": "",
+      "description": "Shepperton",
       "range": [
         93,
         94
       ],
       "_id": "w5n6tIzRvMR2zrBr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.w5n6tIzRvMR2zrBr"
     },
     {
-      "text": "Ortov",
+      "type": "text",
+      "name": "",
+      "description": "Ortov",
       "range": [
         95,
         96
       ],
       "_id": "a3wMD7RBEGustxsT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.a3wMD7RBEGustxsT"
     },
     {
-      "text": "Williams",
+      "type": "text",
+      "name": "",
+      "description": "Williams",
       "range": [
         97,
         98
       ],
       "_id": "WVIKIQmQlTO5XxJS",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!DLoLTBuo9Oc5K7ub.WVIKIQmQlTO5XxJS"
     },
     {
-      "text": "Al-Harmah",
+      "type": "text",
+      "name": "",
+      "description": "Al-Harmah",
       "range": [
         99,
         100
       ],
       "_id": "Tzx7VTlyaZ8nJDI1",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

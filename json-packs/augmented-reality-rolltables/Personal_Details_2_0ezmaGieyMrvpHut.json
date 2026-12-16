@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Controls black tech imports",
+      "type": "text",
+      "name": "",
+      "description": "Controls black tech imports",
       "range": [
         1,
         2
       ],
       "_id": "Feie1JKDYSvicZuz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.Feie1JKDYSvicZuz"
     },
     {
-      "text": "Bribes the staff of her rivals",
+      "type": "text",
+      "name": "",
+      "description": "Bribes the staff of her rivals",
       "range": [
         3,
         4
       ],
       "_id": "OLBJGiMaI6WvO6MP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -33,14 +33,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.OLBJGiMaI6WvO6MP"
     },
     {
-      "text": "Breeds biogenetic horrors",
+      "type": "text",
+      "name": "",
+      "description": "Breeds biogenetic horrors",
       "range": [
         5,
         6
       ],
       "_id": "3GXdJzn1WJpP0qXp",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -48,14 +48,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.3GXdJzn1WJpP0qXp"
     },
     {
-      "text": "Finest art collection in city",
+      "type": "text",
+      "name": "",
+      "description": "Finest art collection in city",
       "range": [
         7,
         8
       ],
       "_id": "yzDBp4pxVMGa5jA6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -63,14 +63,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.yzDBp4pxVMGa5jA6"
     },
     {
-      "text": "Hoards 'occult' objects",
+      "type": "text",
+      "name": "",
+      "description": "Hoards 'occult' objects",
       "range": [
         9,
         10
       ],
       "_id": "A7s4GQCwzgqMbREo",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -78,14 +78,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.A7s4GQCwzgqMbREo"
     },
     {
-      "text": "Collector of antique technology",
+      "type": "text",
+      "name": "",
+      "description": "Collector of antique technology",
       "range": [
         11,
         12
       ],
       "_id": "DCtiOwlkuvZM1x7P",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -93,14 +93,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.DCtiOwlkuvZM1x7P"
     },
     {
-      "text": "Owns swathes of farmplexes",
+      "type": "text",
+      "name": "",
+      "description": "Owns swathes of farmplexes",
       "range": [
         13,
         14
       ],
       "_id": "AsqsaAOPN9dtrYcN",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -108,14 +108,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.AsqsaAOPN9dtrYcN"
     },
     {
-      "text": "Breeds &amp; trains combat clones",
+      "type": "text",
+      "name": "",
+      "description": "Breeds &amp; trains combat clones",
       "range": [
         15,
         16
       ],
       "_id": "dhGoLpAu3ewEZHpr",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -123,14 +123,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.dhGoLpAu3ewEZHpr"
     },
     {
-      "text": "Owns &amp; operates sex resorts",
+      "type": "text",
+      "name": "",
+      "description": "Owns &amp; operates sex resorts",
       "range": [
         17,
         18
       ],
       "_id": "0r4pDRt4Ez1mWai7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -138,14 +138,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.0r4pDRt4Ez1mWai7"
     },
     {
-      "text": "Well regarded psychotherapist",
+      "type": "text",
+      "name": "",
+      "description": "Well regarded psychotherapist",
       "range": [
         19,
         20
       ],
       "_id": "NodxT6khSkg69ayQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -153,14 +153,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.NodxT6khSkg69ayQ"
     },
     {
-      "text": "Security extremely loyal to her",
+      "type": "text",
+      "name": "",
+      "description": "Security extremely loyal to her",
       "range": [
         21,
         22
       ],
       "_id": "Zvt15fvr17ZVKUK7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -168,14 +168,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.Zvt15fvr17ZVKUK7"
     },
     {
-      "text": "Owns assemblery districts",
+      "type": "text",
+      "name": "",
+      "description": "Owns assemblery districts",
       "range": [
         23,
         24
       ],
       "_id": "uOjAT7nbbFE6P9f5",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -183,14 +183,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.uOjAT7nbbFE6P9f5"
     },
     {
-      "text": "Expert in corporate law",
+      "type": "text",
+      "name": "",
+      "description": "Expert in corporate law",
       "range": [
         25,
         26
       ],
       "_id": "5WVHl2bv3Re18VWT",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -198,14 +198,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.5WVHl2bv3Re18VWT"
     },
     {
-      "text": "Head of International retail",
+      "type": "text",
+      "name": "",
+      "description": "Head of International retail",
       "range": [
         27,
         28
       ],
       "_id": "kTd1PPNSP0jjue6Z",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -213,14 +213,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.kTd1PPNSP0jjue6Z"
     },
     {
-      "text": "Old money aristocratic family",
+      "type": "text",
+      "name": "",
+      "description": "Old money aristocratic family",
       "range": [
         29,
         30
       ],
       "_id": "88Wg0NfY8K5mqLO2",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -228,14 +228,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.88Wg0NfY8K5mqLO2"
     },
     {
-      "text": "Health &amp; Safety executive",
+      "type": "text",
+      "name": "",
+      "description": "Health &amp; Safety executive",
       "range": [
         31,
         32
       ],
       "_id": "izLzyMLvXQPbIZF0",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -243,14 +243,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.izLzyMLvXQPbIZF0"
     },
     {
-      "text": "Exceptionally skilled hacker",
+      "type": "text",
+      "name": "",
+      "description": "Exceptionally skilled hacker",
       "range": [
         33,
         34
       ],
       "_id": "FsamTZ3hMV7FZwS6",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -258,14 +258,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.FsamTZ3hMV7FZwS6"
     },
     {
-      "text": "Head of Administration",
+      "type": "text",
+      "name": "",
+      "description": "Head of Administration",
       "range": [
         35,
         36
       ],
       "_id": "CSfPnVlmVNBaS0Gs",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -273,14 +273,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.CSfPnVlmVNBaS0Gs"
     },
     {
-      "text": "Head of BioDivision R&amp;D",
+      "type": "text",
+      "name": "",
+      "description": "Head of BioDivision R&amp;D",
       "range": [
         37,
         38
       ],
       "_id": "kRRaom2tt6i16zXt",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -288,14 +288,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.kRRaom2tt6i16zXt"
     },
     {
-      "text": "Media Operations liaison",
+      "type": "text",
+      "name": "",
+      "description": "Media Operations liaison",
       "range": [
         39,
         40
       ],
       "_id": "5fMCB0Yrz1k5817d",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -303,14 +303,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.5fMCB0Yrz1k5817d"
     },
     {
-      "text": "Monitors company AI stable",
+      "type": "text",
+      "name": "",
+      "description": "Monitors company AI stable",
       "range": [
         41,
         42
       ],
       "_id": "Se0bVOlYh388LKOE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -318,14 +318,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.Se0bVOlYh388LKOE"
     },
     {
-      "text": "Current Chief executive Officer",
+      "type": "text",
+      "name": "",
+      "description": "Current Chief executive Officer",
       "range": [
         43,
         44
       ],
       "_id": "QzXR7hHdoKeQzuDf",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -333,14 +333,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.QzXR7hHdoKeQzuDf"
     },
     {
-      "text": "Wife; controls access to CEO",
+      "type": "text",
+      "name": "",
+      "description": "Wife; controls access to CEO",
       "range": [
         45,
         46
       ],
       "_id": "ffqjgYjF3qeJfKpo",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -348,14 +348,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.ffqjgYjF3qeJfKpo"
     },
     {
-      "text": "Popular decadent socialite",
+      "type": "text",
+      "name": "",
+      "description": "Popular decadent socialite",
       "range": [
         47,
         48
       ],
       "_id": "bIzvulugjZIJbRAG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -363,14 +363,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.bIzvulugjZIJbRAG"
     },
     {
-      "text": "Famous society tastemaker",
+      "type": "text",
+      "name": "",
+      "description": "Famous society tastemaker",
       "range": [
         49,
         50
       ],
       "_id": "q71AR3Q2GItptR7U",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -378,14 +378,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.q71AR3Q2GItptR7U"
     },
     {
-      "text": "Highly cosmetically enhanced",
+      "type": "text",
+      "name": "",
+      "description": "Highly cosmetically enhanced",
       "range": [
         51,
         52
       ],
       "_id": "McR6AJrHUQl154oW",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -393,14 +393,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.McR6AJrHUQl154oW"
     },
     {
-      "text": "Importer of pharmaceuticals",
+      "type": "text",
+      "name": "",
+      "description": "Importer of pharmaceuticals",
       "range": [
         53,
         54
       ],
       "_id": "J52IiYPiLqDpB2yP",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -408,14 +408,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.J52IiYPiLqDpB2yP"
     },
     {
-      "text": "Employs the finest chefs",
+      "type": "text",
+      "name": "",
+      "description": "Employs the finest chefs",
       "range": [
         55,
         56
       ],
       "_id": "IDuFWCseHFon8lWz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -423,14 +423,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.IDuFWCseHFon8lWz"
     },
     {
-      "text": "Internal Security Director",
+      "type": "text",
+      "name": "",
+      "description": "Internal Security Director",
       "range": [
         57,
         58
       ],
       "_id": "8TTfHG8e3hGgc094",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -438,14 +438,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.8TTfHG8e3hGgc094"
     },
     {
-      "text": "Poached from major rival",
+      "type": "text",
+      "name": "",
+      "description": "Poached from major rival",
       "range": [
         59,
         60
       ],
       "_id": "Rw5CYFgH5P39f8o7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -453,14 +453,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.Rw5CYFgH5P39f8o7"
     },
     {
-      "text": "Black Operations executive",
+      "type": "text",
+      "name": "",
+      "description": "Black Operations executive",
       "range": [
         61,
         62
       ],
       "_id": "Ei4TQ7BAhkJLh6YA",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -468,14 +468,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.Ei4TQ7BAhkJLh6YA"
     },
     {
-      "text": "Decorated combat veteran",
+      "type": "text",
+      "name": "",
+      "description": "Decorated combat veteran",
       "range": [
         63,
         64
       ],
       "_id": "1MV4xO6NJs9PpFtO",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -483,14 +483,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.1MV4xO6NJs9PpFtO"
     },
     {
-      "text": "Skilled investigator",
+      "type": "text",
+      "name": "",
+      "description": "Skilled investigator",
       "range": [
         65,
         66
       ],
       "_id": "s29uslavlc7Fs8ZV",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -498,14 +498,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.s29uslavlc7Fs8ZV"
     },
     {
-      "text": "Handsome economist",
+      "type": "text",
+      "name": "",
+      "description": "Handsome economist",
       "range": [
         67,
         68
       ],
       "_id": "OPHiOgJtKh8a7zCc",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -513,14 +513,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.OPHiOgJtKh8a7zCc"
     },
     {
-      "text": "Award winning marketeer",
+      "type": "text",
+      "name": "",
+      "description": "Award winning marketeer",
       "range": [
         69,
         70
       ],
       "_id": "xgE8yvpSfcdbjQdJ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -528,14 +528,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.xgE8yvpSfcdbjQdJ"
     },
     {
-      "text": "CEO's Physician",
+      "type": "text",
+      "name": "",
+      "description": "CEO's Physician",
       "range": [
         71,
         72
       ],
       "_id": "mG1ZaXVsra2u1QDQ",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -543,14 +543,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.mG1ZaXVsra2u1QDQ"
     },
     {
-      "text": "Public relations executive",
+      "type": "text",
+      "name": "",
+      "description": "Public relations executive",
       "range": [
         73,
         74
       ],
       "_id": "JvQ7nH7EL0JYggI7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -558,14 +558,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.JvQ7nH7EL0JYggI7"
     },
     {
-      "text": "Human resources executive",
+      "type": "text",
+      "name": "",
+      "description": "Human resources executive",
       "range": [
         75,
         76
       ],
       "_id": "WDoVpKciZVN9ndlG",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -573,14 +573,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.WDoVpKciZVN9ndlG"
     },
     {
-      "text": "Company Security operative",
+      "type": "text",
+      "name": "",
+      "description": "Company Security operative",
       "range": [
         77,
         78
       ],
       "_id": "oZVHvi8AQk2h8q49",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -588,14 +588,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.oZVHvi8AQk2h8q49"
     },
     {
-      "text": "Oversees sales divisions",
+      "type": "text",
+      "name": "",
+      "description": "Oversees sales divisions",
       "range": [
         79,
         80
       ],
       "_id": "DBv4GV1wLEI59Klz",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -603,14 +603,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.DBv4GV1wLEI59Klz"
     },
     {
-      "text": "Funniest company employee",
+      "type": "text",
+      "name": "",
+      "description": "Funniest company employee",
       "range": [
         81,
         82
       ],
       "_id": "C8aEv6AswzaqmpTn",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -618,14 +618,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.C8aEv6AswzaqmpTn"
     },
     {
-      "text": "Uniformed Security Manager",
+      "type": "text",
+      "name": "",
+      "description": "Uniformed Security Manager",
       "range": [
         83,
         84
       ],
       "_id": "dKCBMwq0NfZWElTU",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -633,14 +633,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.dKCBMwq0NfZWElTU"
     },
     {
-      "text": "CEO's Personal Assistant",
+      "type": "text",
+      "name": "",
+      "description": "CEO's Personal Assistant",
       "range": [
         85,
         86
       ],
       "_id": "N1yEVtz1yDJsUoMI",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -648,14 +648,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.N1yEVtz1yDJsUoMI"
     },
     {
-      "text": "Digital Security executive",
+      "type": "text",
+      "name": "",
+      "description": "Digital Security executive",
       "range": [
         87,
         88
       ],
       "_id": "J2qjK3WkWMuIUqsk",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -663,14 +663,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.J2qjK3WkWMuIUqsk"
     },
     {
-      "text": "Lovely child; society darling",
+      "type": "text",
+      "name": "",
+      "description": "Lovely child; society darling",
       "range": [
         89,
         90
       ],
       "_id": "bmXOzqv28ifelZhE",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -678,14 +678,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.bmXOzqv28ifelZhE"
     },
     {
-      "text": "Expert in cybernetic systems",
+      "type": "text",
+      "name": "",
+      "description": "Expert in cybernetic systems",
       "range": [
         91,
         92
       ],
       "_id": "EGAvJXwYicPrAFno",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -693,14 +693,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.EGAvJXwYicPrAFno"
     },
     {
-      "text": "Undervalued and overlooked",
+      "type": "text",
+      "name": "",
+      "description": "Undervalued and overlooked",
       "range": [
         93,
         94
       ],
       "_id": "AUlTNGfHFEImZQN7",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -708,14 +708,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.AUlTNGfHFEImZQN7"
     },
     {
-      "text": "Universally feared",
+      "type": "text",
+      "name": "",
+      "description": "Universally feared",
       "range": [
         95,
         96
       ],
       "_id": "8kQRxaGkAJBuZ7Ga",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -723,14 +723,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.8kQRxaGkAJBuZ7Ga"
     },
     {
-      "text": "Resource management",
+      "type": "text",
+      "name": "",
+      "description": "Resource management",
       "range": [
         97,
         98
       ],
       "_id": "coAfjMpx2Bb3oZXY",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -738,14 +738,14 @@
       "_key": "!tables.results!0ezmaGieyMrvpHut.coAfjMpx2Bb3oZXY"
     },
     {
-      "text": "Enhanced killer of some renown",
+      "type": "text",
+      "name": "",
+      "description": "Enhanced killer of some renown",
       "range": [
         99,
         100
       ],
       "_id": "wzLikVPd0UahUTgM",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

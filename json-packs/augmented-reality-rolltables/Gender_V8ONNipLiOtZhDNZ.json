@@ -3,14 +3,14 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Female",
+      "type": "text",
+      "name": "",
+      "description": "Female",
       "range": [
         1,
         50
       ],
       "_id": "3AgV0VdTHGAn6Fvl",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},
@@ -18,14 +18,14 @@
       "_key": "!tables.results!V8ONNipLiOtZhDNZ.3AgV0VdTHGAn6Fvl"
     },
     {
-      "text": "Male",
+      "type": "text",
+      "name": "",
+      "description": "Male",
       "range": [
         51,
         100
       ],
       "_id": "LYWMeWud4lK3LJP3",
-      "type": 0,
-      "documentId": null,
       "weight": 1,
       "drawn": false,
       "flags": {},

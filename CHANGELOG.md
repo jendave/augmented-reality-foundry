@@ -2,6 +2,10 @@
 
 [Augmented Reality Cyberpunk City Kit](https://foundryvtt.com/packages/augmented-reality-foundry)
 
+## [2.0.1](https://github.com/jendave/augmented-reality/blob/main/CHANGELOG.md) (2026-12-17)
+
+* Removed the exporting user's id from the ownership and last-modified fields of every compendium entry.
+
 ## [2.0.0](https://github.com/jendave/augmented-reality/blob/main/CHANGELOG.md) (2026-12-15)
 
 * Fix typos in the oracle tables.

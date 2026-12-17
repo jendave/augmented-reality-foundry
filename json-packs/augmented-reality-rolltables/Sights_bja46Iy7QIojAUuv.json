@@ -776,8 +776,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -786,7 +785,7 @@
     "coreVersion": "11.315",
     "createdTime": 1699569755813,
     "modifiedTime": 1699648636810,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": null
   },
   "_key": "!tables!bja46Iy7QIojAUuv"
 }

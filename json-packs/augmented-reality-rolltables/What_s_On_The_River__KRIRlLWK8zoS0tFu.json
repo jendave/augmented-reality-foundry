@@ -167,13 +167,12 @@
     "coreVersion": "11.315",
     "createdTime": 1699569984581,
     "modifiedTime": 1700038787273,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": null
   },
   "_id": "KRIRlLWK8zoS0tFu",
   "sort": 200000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "_key": "!tables!KRIRlLWK8zoS0tFu"
 }

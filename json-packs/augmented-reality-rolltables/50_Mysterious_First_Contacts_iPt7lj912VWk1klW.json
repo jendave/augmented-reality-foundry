@@ -767,13 +767,12 @@
     "coreVersion": "11.315",
     "createdTime": 1699570768838,
     "modifiedTime": 1699657700238,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": null
   },
   "_id": "iPt7lj912VWk1klW",
   "sort": 200000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "_key": "!tables!iPt7lj912VWk1klW"
 }

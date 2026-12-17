@@ -161,8 +161,7 @@
   "folder": "8pYm7Gqe6NtxvRgt",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {
@@ -175,7 +174,7 @@
     "coreVersion": "11.315",
     "createdTime": 1699569802256,
     "modifiedTime": 1699698298207,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": null
   },
   "_key": "!tables!4wwXFtYEc5AaovG0"
 }

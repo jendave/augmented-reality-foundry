@@ -1517,13 +1517,12 @@
     "coreVersion": "11.315",
     "createdTime": 1699570538994,
     "modifiedTime": 1699656353579,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": null
   },
   "_id": "pUjJJy6YTISP6uEC",
   "sort": 300000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "_key": "!tables!pUjJJy6YTISP6uEC"
 }

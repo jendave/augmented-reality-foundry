@@ -19,6 +19,7 @@ Augmented Reality: The Holistic City Kit For Cyberpunk Games can also be found a
 * Enhance your games of the dark future, with the easy to use Augmented Reality Cyberpunk City Kit. Inside, you'll find over 50 tables designed to assist gamesmasters who need to improvise futuristic city details, or who have found that they are unprepared for where their players are heading.
 * The FoundryVTT module includes roll tables and macros for the tables in the kit.
 * The information provided in this city kit is presented stat-free and system agnostic, suitable for any dark future RPG.
+* The module works with any game system.
 
 ## Module Installation
 
@@ -30,15 +31,17 @@ Or use this URL and click on `Install`:
 https://github.com/jendave/augmented-reality-foundry/releases/latest/download/module.json
 ```
 
-### Install Rolltables
+### Macros
 
-Open the `Augmented Reality Rolltables` compendium and copy the folders to the `Rollable Tables` tab.
+Macros for the kit can be found in the `Augmented Reality Macros` compendium. Drag and drop any you need into the macro toolbar. The macros roll the tables straight from the `Augmented Reality Roll Tables` compendium, so the tables do not need to be copied into the world first. Macros use the current `Roll Mode` when executed.
 
-### Install Macros
+### Roll Tables
 
-Macros for the kit can be found in the `Augmented Reality Macros` compendium. Drag and drop any you need into the macro toolbar. Macros use the current `Roll Mode` when executed.
+To roll the tables yourself, open the `Augmented Reality Roll Tables` compendium and roll them from there, or copy the folders you want into the `Rollable Tables` tab.
 
-### Ironsworn/Starforged Tip - Use Custom Folders to add Character Sheet Oracles
+### System Tips
+
+#### Ironsworn/Starforged - Use Custom Folders to add Character Sheet Oracles
 
 * Use this method to add the Augmented Reality kit.
 * If it does not already exist, create a `Custom Oracles` folder in `Rollable Tables` tab called:
@@ -48,13 +51,34 @@ Macros for the kit can be found in the `Augmented Reality Macros` compendium. Dr
   * `Własne Wyrocznie` - PL
   * `Свои оракулы` - RU
 
-Open the `Augmented Reality Rolltables` compendium and copy the folders into the `Rollable Tables` `Custom Oracles` folder.
+Open the `Augmented Reality Roll Tables` compendium and copy the folders into the `Rollable Tables` `Custom Oracles` folder.
 
 ![Rollable Tables - Custom Oracles](https://github.com/jendave/augmented-reality-foundry/blob/main/docs/custom-oracles-rollable-tables.jpg?raw=true)
 
 The Oracles will be available in the Character sheet under `Custom Oracles`.
 
 ![Character Sheet - Custom Oracles](https://github.com/jendave/augmented-reality-foundry/blob/main/docs/custom-oracles-character-sheet.jpg?raw=true)
+
+## Development
+
+The roll tables and macros live as JSON sources in `json-packs/`, compiled into compendium packs by the build:
+
+```bash
+npm install
+npm run check   # the tests, then the build
+npm run build   # validate, stage dist/ and compile the packs
+npm run unpack  # bring changes made in Foundry back into json-packs/
+```
+
+`script/validate.mjs` runs before every build. It checks:
+
+* the manifest, which must stay free of system relationships
+* that every table's ranges cover its formula, allowing the paired "Roll twice" copies
+* that every link and every table a macro rolls exists
+* that the macros parse, show every result of a table that can roll again, and use no APIs deprecated in Foundry v13 or v14 (such as the V1 `Dialog`) and no undeclared globals
+* that no exported user ids or system flags remain
+
+After `npm run unpack`, reset `ownership` to `{"default": 0}` and `_stats.lastModifiedBy` to `null`, or the validator fails. One-off scripts that have already been applied are in `script/migrations/`.
 
 ## Contact
 

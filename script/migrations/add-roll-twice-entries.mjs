@@ -2,6 +2,8 @@
 /**
  * Convert "Roll twice" text results into two document results that reference
  * the same roll table (Foundry rolls twice on overlapping ranges).
+ *
+ * One-off migration, already applied in 1.1.1; kept for reference.
  */
 import crypto from 'node:crypto'
 import fs from 'node:fs'
@@ -9,7 +11,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const packDir = path.join(__dirname, '../json-packs/augmented-reality-rolltables')
+const packDir = path.join(__dirname, '../../json-packs/augmented-reality-rolltables')
 
 const MODULE = 'augmented-reality-foundry'
 const COMPENDIUM = 'augmentedrealityrolltables'
